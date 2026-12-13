@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+data/
+derived/
+keys/
+*.gguf
+*.safetensors
+*.pt
+*.pkl
+.env
