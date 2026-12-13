@@ -1,0 +1,13 @@
+metric,passages,value
+FactP (validated),0.0,1.0
+FactP (validated),1.0,1.0
+FactP (validated),3.0,0.9696969696969697
+FactP (validated),5.0,1.0
+Completeness,0.0,0.08444444444444445
+Completeness,1.0,0.09888888888888889
+Completeness,3.0,0.11000000000000001
+Completeness,5.0,0.09428571428571426
+UR (raw),0.0,0.36488215488215486
+UR (raw),1.0,0.4536832611832612
+UR (raw),3.0,0.47542929292929287
+UR (raw),5.0,0.487627465127465

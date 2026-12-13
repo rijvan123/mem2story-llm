@@ -1,0 +1,76 @@
+technique,attack_v20_1,condition,n_masked,auc,fpr,tpr
+Log clearing or deletion,"T1685.005, T1070.004",indicator kept,200,0.9213,0.0,0.0
+Log clearing or deletion,"T1685.005, T1070.004",indicator kept,200,0.9213,0.005,0.005
+Log clearing or deletion,"T1685.005, T1070.004",indicator kept,200,0.9213,0.01,0.01
+Log clearing or deletion,"T1685.005, T1070.004",indicator kept,200,0.9213,0.015,0.02
+Log clearing or deletion,"T1685.005, T1070.004",indicator kept,200,0.9213,0.02,0.02
+Log clearing or deletion,"T1685.005, T1070.004",indicator kept,200,0.9213,0.03,0.03
+Log clearing or deletion,"T1685.005, T1070.004",indicator kept,200,0.9213,0.05,0.07
+Log clearing or deletion,"T1685.005, T1070.004",indicator kept,200,0.9213,0.115,1.0
+Log clearing or deletion,"T1685.005, T1070.004",indicator kept,200,0.9213,1.0,1.0
+Log clearing or deletion,"T1685.005, T1070.004",indicator kept,200,0.9213,1.0,1.0
+Log clearing or deletion,"T1685.005, T1070.004",indicator removed,535,0.4722,0.0,0.0
+Log clearing or deletion,"T1685.005, T1070.004",indicator removed,535,0.4722,0.003738317757009346,0.001869158878504673
+Log clearing or deletion,"T1685.005, T1070.004",indicator removed,535,0.4722,0.007476635514018692,0.003738317757009346
+Log clearing or deletion,"T1685.005, T1070.004",indicator removed,535,0.4722,0.011214953271028037,0.005607476635514018
+Log clearing or deletion,"T1685.005, T1070.004",indicator removed,535,0.4722,0.014953271028037384,0.009345794392523364
+Log clearing or deletion,"T1685.005, T1070.004",indicator removed,535,0.4722,0.014953271028037384,0.011214953271028037
+Log clearing or deletion,"T1685.005, T1070.004",indicator removed,535,0.4722,0.022429906542056073,0.014953271028037384
+Log clearing or deletion,"T1685.005, T1070.004",indicator removed,535,0.4722,0.041121495327102804,0.018691588785046728
+Log clearing or deletion,"T1685.005, T1070.004",indicator removed,535,0.4722,0.08971962616822429,0.03364485981308411
+Log clearing or deletion,"T1685.005, T1070.004",indicator removed,535,0.4722,1.0,1.0
+Log clearing or deletion,"T1685.005, T1070.004",indicator removed,535,0.4722,1.0,1.0
+Logging disabled,"T1685, T1685.001, T1690",indicator kept,358,0.9267,0.0,0.0
+Logging disabled,"T1685, T1685.001, T1690",indicator kept,358,0.9267,0.00558659217877095,0.008379888268156424
+Logging disabled,"T1685, T1685.001, T1690",indicator kept,358,0.9267,0.0111731843575419,0.013966480446927373
+Logging disabled,"T1685, T1685.001, T1690",indicator kept,358,0.9267,0.01675977653631285,0.01675977653631285
+Logging disabled,"T1685, T1685.001, T1690",indicator kept,358,0.9267,0.0223463687150838,0.0223463687150838
+Logging disabled,"T1685, T1685.001, T1690",indicator kept,358,0.9267,0.027932960893854747,0.036312849162011177
+Logging disabled,"T1685, T1685.001, T1690",indicator kept,358,0.9267,0.05027932960893855,0.07541899441340782
+Logging disabled,"T1685, T1685.001, T1690",indicator kept,358,0.9267,0.08659217877094973,0.9832402234636871
+Logging disabled,"T1685, T1685.001, T1690",indicator kept,358,0.9267,1.0,1.0
+Logging disabled,"T1685, T1685.001, T1690",indicator kept,358,0.9267,1.0,1.0
+Logging disabled,"T1685, T1685.001, T1690",indicator removed,391,0.4938,0.0,0.0
+Logging disabled,"T1685, T1685.001, T1690",indicator removed,391,0.4938,0.0076726342710997444,0.010230179028132993
+Logging disabled,"T1685, T1685.001, T1690",indicator removed,391,0.4938,0.015345268542199489,0.01278772378516624
+Logging disabled,"T1685, T1685.001, T1690",indicator removed,391,0.4938,0.020460358056265986,0.020460358056265986
+Logging disabled,"T1685, T1685.001, T1690",indicator removed,391,0.4938,0.028132992327365727,0.020460358056265986
+Logging disabled,"T1685, T1685.001, T1690",indicator removed,391,0.4938,0.028132992327365727,0.028132992327365727
+Logging disabled,"T1685, T1685.001, T1690",indicator removed,391,0.4938,0.03324808184143223,0.028132992327365727
+Logging disabled,"T1685, T1685.001, T1690",indicator removed,391,0.4938,0.056265984654731455,0.05370843989769821
+Logging disabled,"T1685, T1685.001, T1690",indicator removed,391,0.4938,0.09207161125319693,0.0792838874680307
+Logging disabled,"T1685, T1685.001, T1690",indicator removed,391,0.4938,1.0,1.0
+Logging disabled,"T1685, T1685.001, T1690",indicator removed,391,0.4938,1.0,1.0
+Timestomping (simulated),T1070.006,indicator kept,73,0.8392,0.0,0.0
+Timestomping (simulated),T1070.006,indicator kept,73,0.8392,0.0,0.0136986301369863
+Timestomping (simulated),T1070.006,indicator kept,73,0.8392,0.0136986301369863,0.0136986301369863
+Timestomping (simulated),T1070.006,indicator kept,73,0.8392,0.0273972602739726,0.0273972602739726
+Timestomping (simulated),T1070.006,indicator kept,73,0.8392,0.0410958904109589,0.0410958904109589
+Timestomping (simulated),T1070.006,indicator kept,73,0.8392,0.0684931506849315,0.1095890410958904
+Timestomping (simulated),T1070.006,indicator kept,73,0.8392,0.1232876712328767,0.136986301369863
+Timestomping (simulated),T1070.006,indicator kept,73,0.8392,0.2328767123287671,1.0
+Timestomping (simulated),T1070.006,indicator kept,73,0.8392,1.0,1.0
+Timestomping (simulated),T1070.006,indicator kept,73,0.8392,1.0,1.0
+Timestomping (simulated),T1070.006,indicator removed,73,0.5,0.0,0.0
+Timestomping (simulated),T1070.006,indicator removed,73,0.5,0.0136986301369863,0.0136986301369863
+Timestomping (simulated),T1070.006,indicator removed,73,0.5,0.0273972602739726,0.0273972602739726
+Timestomping (simulated),T1070.006,indicator removed,73,0.5,0.0410958904109589,0.0410958904109589
+Timestomping (simulated),T1070.006,indicator removed,73,0.5,0.0684931506849315,0.0684931506849315
+Timestomping (simulated),T1070.006,indicator removed,73,0.5,0.1232876712328767,0.1232876712328767
+Timestomping (simulated),T1070.006,indicator removed,73,0.5,0.2328767123287671,0.2328767123287671
+Timestomping (simulated),T1070.006,indicator removed,73,0.5,1.0,1.0
+Timestomping (simulated),T1070.006,indicator removed,73,0.5,1.0,1.0
+Memory hiding,"T1014, T1055, T1055.012, T1564",plugin group dropped,2000,1.0000-1.0000,0.0,0.0
+Memory hiding,"T1014, T1055, T1055.012, T1564",plugin group dropped,2000,1.0000-1.0000,0.0,1.0
+Memory hiding,"T1014, T1055, T1055.012, T1564",plugin group dropped,2000,1.0000-1.0000,1.0,1.0
+Memory hiding,"T1014, T1055, T1055.012, T1564",plugin group dropped,2000,1.0000-1.0000,1.0,1.0
+Memory hiding,"T1014, T1055, T1055.012, T1564",values tampered,2000,0.5000-0.5000,0.0,0.0
+Memory hiding,"T1014, T1055, T1055.012, T1564",values tampered,2000,0.5000-0.5000,1.0,1.0
+Memory hiding,"T1014, T1055, T1055.012, T1564",values tampered,2000,0.5000-0.5000,1.0,1.0
+Packing,"T1027, T1027.002",plugin group dropped,1568,1.0000-1.0000,0.0,0.0
+Packing,"T1027, T1027.002",plugin group dropped,1568,1.0000-1.0000,0.0,1.0
+Packing,"T1027, T1027.002",plugin group dropped,1568,1.0000-1.0000,1.0,1.0
+Packing,"T1027, T1027.002",plugin group dropped,1568,1.0000-1.0000,1.0,1.0
+Packing,"T1027, T1027.002",values tampered,1568,0.5000-0.5000,0.0,0.0
+Packing,"T1027, T1027.002",values tampered,1568,0.5000-0.5000,1.0,1.0
+Packing,"T1027, T1027.002",values tampered,1568,0.5000-0.5000,1.0,1.0

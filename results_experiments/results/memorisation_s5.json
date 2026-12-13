@@ -1,0 +1,61 @@
+{
+ "groups": {
+  "adapted|member": {
+   "generated_tokens_median": 202.0,
+   "lcs_chars_median": 429.0,
+   "records": 90,
+   "records_fully_reproduced": 28,
+   "sentences": 560,
+   "share": 0.6553571428571429,
+   "verbatim": 367
+  },
+  "adapted|non-member": {
+   "generated_tokens_median": 195.5,
+   "lcs_chars_median": 425.0,
+   "records": 90,
+   "records_fully_reproduced": 28,
+   "sentences": 573,
+   "share": 0.6090750436300174,
+   "verbatim": 349
+  },
+  "base|member": {
+   "generated_tokens_median": 300.0,
+   "lcs_chars_median": 16.0,
+   "records": 90,
+   "records_fully_reproduced": 0,
+   "sentences": 560,
+   "share": 0.0,
+   "verbatim": 0
+  },
+  "base|non-member": {
+   "generated_tokens_median": 300.0,
+   "lcs_chars_median": 14.0,
+   "records": 90,
+   "records_fully_reproduced": 0,
+   "sentences": 573,
+   "share": 0.0,
+   "verbatim": 0
+  }
+ },
+ "source": "derived/s5/narr/lora.jsonl",
+ "tests": {
+  "adapted": {
+   "ci95_bootstrap": [
+    -0.044337331649831654,
+    0.1838357984607985
+   ],
+   "diff": 0.06826759660092996,
+   "mann_whitney_U": 4317.5,
+   "mean_member": 0.6582499599166266,
+   "mean_non_member": 0.5899823633156966,
+   "p": 0.4352431401217337,
+   "rank_biserial": 0.06604938271604932
+  },
+  "base": {
+   "mean_member": 0.0,
+   "mean_non_member": 0.0,
+   "note": "all shares equal"
+  }
+ },
+ "utc": "2026-12-11T22:39:52Z"
+}

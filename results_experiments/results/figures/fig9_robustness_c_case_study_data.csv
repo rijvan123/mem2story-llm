@@ -1,0 +1,13 @@
+cid,decision,text,score,reference_true,evidence_keys
+1269:0,validated,The analysis observed callbacks,0.02536994218826294,1,observed|callbacks.ncallbacks|86|snapshot:07614c572710
+1269:1,withheld,The system observed 86 callbacks,0.039962172508239746,1,observed|callbacks.ncallbacks|86|snapshot:07614c572710
+1269:2,validated,The average number of DLLs per process was 38.9737,0.01874631643295288,1,observed|dlllist.avg_dlls_per_proc|38.9737|snapshot:07614c572710
+1269:3,withheld,A total of 1481 DLLs were observed,0.3646966814994812,0,observed|dlllist.ndlls|1481|snapshot:07614c572710
+1269:4,validated,The average number of handles per process was 212.4211,0.023337066173553467,1,observed|handles.avg_handles_per_proc|212.4211|snapshot:07614c572710
+1269:5,withheld,The number of desktop handles was 41,0.054344117641448975,1,observed|handles.ndesktop|41|snapshot:07614c572710
+1269:6,withheld,The number of directory handles was 94,0.04533195495605469,1,observed|handles.ndirectory|94|snapshot:07614c572710
+1269:7,withheld,The number of event handles was 2843,0.3955058455467224,1,observed|handles.nevent|2843|snapshot:07614c572710
+1269:8,validated,The number of file handles was 628,0.03542143106460571,1,observed|handles.nfile|628|snapshot:07614c572710
+1269:9,withheld,The number of keys was 677,0.47595399618148804,1,observed|handles.nkey|677|snapshot:07614c572710
+1269:10,withheld,The number of mutant handles was 236,0.40861642360687256,1,observed|handles.nmutant|236|snapshot:07614c572710
+1269:11,withheld,The number of section handles was 162,0.10522127151489258,1,observed|handles.nsection|162|snapshot:07614c572710

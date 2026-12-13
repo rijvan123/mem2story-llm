@@ -1,0 +1,4014 @@
+{
+ "E1": [
+  {
+   "auc": 0.4921,
+   "ci95": [
+    0.3979,
+    0.5863
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 7,
+   "mechanism": "family assignment (label-blind)",
+   "n_neg": 783,
+   "n_pos": 42,
+   "rate": 0.7,
+   "seed": 1
+  },
+  {
+   "auc": 0.4798,
+   "ci95": [
+    0.3894,
+    0.5702
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 7,
+   "mechanism": "family assignment (label-blind)",
+   "n_neg": 783,
+   "n_pos": 42,
+   "rate": 0.7,
+   "seed": 2
+  },
+  {
+   "auc": 0.4348,
+   "ci95": [
+    0.3247,
+    0.5449
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 7,
+   "mechanism": "family assignment (label-blind)",
+   "n_neg": 783,
+   "n_pos": 42,
+   "rate": 0.7,
+   "seed": 3
+  },
+  {
+   "auc": 0.6123,
+   "ci95": [
+    0.5189,
+    0.7056
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 7,
+   "mechanism": "family assignment (label-blind)",
+   "n_neg": 783,
+   "n_pos": 42,
+   "rate": 0.7,
+   "seed": 4
+  },
+  {
+   "auc": 0.4242,
+   "ci95": [
+    0.3356,
+    0.5128
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 7,
+   "mechanism": "family assignment (label-blind)",
+   "n_neg": 783,
+   "n_pos": 42,
+   "rate": 0.7,
+   "seed": 5
+  }
+ ],
+ "E2": [
+  {
+   "auc": 0.4977,
+   "ci95": [
+    0.4916,
+    0.5039
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.1,
+   "seed": 1
+  },
+  {
+   "auc": 0.5038,
+   "ci95": [
+    0.4976,
+    0.5099
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.3,
+   "seed": 1
+  },
+  {
+   "auc": 0.5066,
+   "ci95": [
+    0.5005,
+    0.5128
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.5,
+   "seed": 1
+  },
+  {
+   "auc": 0.4952,
+   "ci95": [
+    0.489,
+    0.5013
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.7,
+   "seed": 1
+  },
+  {
+   "auc": 0.5007,
+   "ci95": [
+    0.4946,
+    0.5068
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.9,
+   "seed": 1
+  },
+  {
+   "auc": 0.4948,
+   "ci95": [
+    0.4874,
+    0.5021
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 10071,
+   "rate": 0.1,
+   "seed": 1
+  },
+  {
+   "auc": 0.5041,
+   "ci95": [
+    0.4968,
+    0.5114
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 10071,
+   "rate": 0.3,
+   "seed": 1
+  },
+  {
+   "auc": 0.5015,
+   "ci95": [
+    0.4942,
+    0.5089
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 10071,
+   "rate": 0.5,
+   "seed": 1
+  },
+  {
+   "auc": 0.4949,
+   "ci95": [
+    0.4876,
+    0.5023
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 10071,
+   "rate": 0.7,
+   "seed": 1
+  },
+  {
+   "auc": 0.5023,
+   "ci95": [
+    0.4949,
+    0.5096
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 10071,
+   "rate": 0.9,
+   "seed": 1
+  },
+  {
+   "auc": 0.5048,
+   "ci95": [
+    0.4975,
+    0.5122
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 10071,
+   "rate": 0.1,
+   "seed": 1
+  },
+  {
+   "auc": 0.4998,
+   "ci95": [
+    0.4925,
+    0.5071
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 10071,
+   "rate": 0.3,
+   "seed": 1
+  },
+  {
+   "auc": 0.5,
+   "ci95": [
+    0.4927,
+    0.5073
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 10071,
+   "rate": 0.5,
+   "seed": 1
+  },
+  {
+   "auc": 0.5011,
+   "ci95": [
+    0.4938,
+    0.5084
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 10071,
+   "rate": 0.7,
+   "seed": 1
+  },
+  {
+   "auc": 0.5093,
+   "ci95": [
+    0.5019,
+    0.5166
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 10071,
+   "rate": 0.9,
+   "seed": 1
+  },
+  {
+   "auc": 0.4999,
+   "ci95": [
+    0.4938,
+    0.506
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.1,
+   "seed": 2
+  },
+  {
+   "auc": 0.5034,
+   "ci95": [
+    0.4972,
+    0.5095
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.3,
+   "seed": 2
+  },
+  {
+   "auc": 0.495,
+   "ci95": [
+    0.4889,
+    0.5011
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.5,
+   "seed": 2
+  },
+  {
+   "auc": 0.4998,
+   "ci95": [
+    0.4936,
+    0.5059
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.7,
+   "seed": 2
+  },
+  {
+   "auc": 0.5008,
+   "ci95": [
+    0.4946,
+    0.5069
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.9,
+   "seed": 2
+  },
+  {
+   "auc": 0.5051,
+   "ci95": [
+    0.4977,
+    0.5124
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 10080,
+   "rate": 0.1,
+   "seed": 2
+  },
+  {
+   "auc": 0.5021,
+   "ci95": [
+    0.4947,
+    0.5094
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 10080,
+   "rate": 0.3,
+   "seed": 2
+  },
+  {
+   "auc": 0.5051,
+   "ci95": [
+    0.4978,
+    0.5124
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 10080,
+   "rate": 0.5,
+   "seed": 2
+  },
+  {
+   "auc": 0.5039,
+   "ci95": [
+    0.4966,
+    0.5112
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 10080,
+   "rate": 0.7,
+   "seed": 2
+  },
+  {
+   "auc": 0.5039,
+   "ci95": [
+    0.4966,
+    0.5112
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 10080,
+   "rate": 0.9,
+   "seed": 2
+  },
+  {
+   "auc": 0.4946,
+   "ci95": [
+    0.4873,
+    0.502
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 10080,
+   "rate": 0.1,
+   "seed": 2
+  },
+  {
+   "auc": 0.5007,
+   "ci95": [
+    0.4934,
+    0.508
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 10080,
+   "rate": 0.3,
+   "seed": 2
+  },
+  {
+   "auc": 0.495,
+   "ci95": [
+    0.4877,
+    0.5024
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 10080,
+   "rate": 0.5,
+   "seed": 2
+  },
+  {
+   "auc": 0.5068,
+   "ci95": [
+    0.4995,
+    0.5142
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 10080,
+   "rate": 0.7,
+   "seed": 2
+  },
+  {
+   "auc": 0.5051,
+   "ci95": [
+    0.4978,
+    0.5124
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 10080,
+   "rate": 0.9,
+   "seed": 2
+  },
+  {
+   "auc": 0.4987,
+   "ci95": [
+    0.4926,
+    0.5049
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.1,
+   "seed": 3
+  },
+  {
+   "auc": 0.5012,
+   "ci95": [
+    0.4951,
+    0.5074
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.3,
+   "seed": 3
+  },
+  {
+   "auc": 0.5,
+   "ci95": [
+    0.4939,
+    0.5062
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.5,
+   "seed": 3
+  },
+  {
+   "auc": 0.5041,
+   "ci95": [
+    0.4979,
+    0.5102
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.7,
+   "seed": 3
+  },
+  {
+   "auc": 0.5084,
+   "ci95": [
+    0.5023,
+    0.5145
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.9,
+   "seed": 3
+  },
+  {
+   "auc": 0.4978,
+   "ci95": [
+    0.4905,
+    0.5052
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 10106,
+   "rate": 0.1,
+   "seed": 3
+  },
+  {
+   "auc": 0.5022,
+   "ci95": [
+    0.4949,
+    0.5095
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 10106,
+   "rate": 0.3,
+   "seed": 3
+  },
+  {
+   "auc": 0.5012,
+   "ci95": [
+    0.4938,
+    0.5085
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 10106,
+   "rate": 0.5,
+   "seed": 3
+  },
+  {
+   "auc": 0.4994,
+   "ci95": [
+    0.4921,
+    0.5068
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 10106,
+   "rate": 0.7,
+   "seed": 3
+  },
+  {
+   "auc": 0.4955,
+   "ci95": [
+    0.4882,
+    0.5029
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 10106,
+   "rate": 0.9,
+   "seed": 3
+  },
+  {
+   "auc": 0.4933,
+   "ci95": [
+    0.486,
+    0.5006
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 10106,
+   "rate": 0.1,
+   "seed": 3
+  },
+  {
+   "auc": 0.4994,
+   "ci95": [
+    0.4921,
+    0.5067
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 10106,
+   "rate": 0.3,
+   "seed": 3
+  },
+  {
+   "auc": 0.4821,
+   "ci95": [
+    0.4747,
+    0.4894
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "below 0.5",
+   "leak": true,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 10106,
+   "rate": 0.5,
+   "seed": 3
+  },
+  {
+   "auc": 0.4982,
+   "ci95": [
+    0.4909,
+    0.5055
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 10106,
+   "rate": 0.7,
+   "seed": 3
+  },
+  {
+   "auc": 0.5118,
+   "ci95": [
+    0.5045,
+    0.5191
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 10106,
+   "rate": 0.9,
+   "seed": 3
+  },
+  {
+   "auc": 0.4965,
+   "ci95": [
+    0.4903,
+    0.5026
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.1,
+   "seed": 4
+  },
+  {
+   "auc": 0.502,
+   "ci95": [
+    0.4958,
+    0.5081
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.3,
+   "seed": 4
+  },
+  {
+   "auc": 0.5005,
+   "ci95": [
+    0.4944,
+    0.5067
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.5,
+   "seed": 4
+  },
+  {
+   "auc": 0.5057,
+   "ci95": [
+    0.4995,
+    0.5118
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.7,
+   "seed": 4
+  },
+  {
+   "auc": 0.5052,
+   "ci95": [
+    0.499,
+    0.5113
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.9,
+   "seed": 4
+  },
+  {
+   "auc": 0.5018,
+   "ci95": [
+    0.4945,
+    0.5092
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 9998,
+   "rate": 0.1,
+   "seed": 4
+  },
+  {
+   "auc": 0.4962,
+   "ci95": [
+    0.4889,
+    0.5035
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 9998,
+   "rate": 0.3,
+   "seed": 4
+  },
+  {
+   "auc": 0.5038,
+   "ci95": [
+    0.4964,
+    0.5111
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 9998,
+   "rate": 0.5,
+   "seed": 4
+  },
+  {
+   "auc": 0.5035,
+   "ci95": [
+    0.4962,
+    0.5109
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 9998,
+   "rate": 0.7,
+   "seed": 4
+  },
+  {
+   "auc": 0.5068,
+   "ci95": [
+    0.4994,
+    0.5141
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 9998,
+   "rate": 0.9,
+   "seed": 4
+  },
+  {
+   "auc": 0.5006,
+   "ci95": [
+    0.4932,
+    0.5079
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 9998,
+   "rate": 0.1,
+   "seed": 4
+  },
+  {
+   "auc": 0.5092,
+   "ci95": [
+    0.5019,
+    0.5166
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 9998,
+   "rate": 0.3,
+   "seed": 4
+  },
+  {
+   "auc": 0.5024,
+   "ci95": [
+    0.4951,
+    0.5097
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 9998,
+   "rate": 0.5,
+   "seed": 4
+  },
+  {
+   "auc": 0.4993,
+   "ci95": [
+    0.492,
+    0.5067
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 9998,
+   "rate": 0.7,
+   "seed": 4
+  },
+  {
+   "auc": 0.5036,
+   "ci95": [
+    0.4963,
+    0.511
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 9998,
+   "rate": 0.9,
+   "seed": 4
+  },
+  {
+   "auc": 0.4978,
+   "ci95": [
+    0.4917,
+    0.504
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.1,
+   "seed": 5
+  },
+  {
+   "auc": 0.502,
+   "ci95": [
+    0.4959,
+    0.5082
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.3,
+   "seed": 5
+  },
+  {
+   "auc": 0.5039,
+   "ci95": [
+    0.4978,
+    0.5101
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.5,
+   "seed": 5
+  },
+  {
+   "auc": 0.4975,
+   "ci95": [
+    0.4913,
+    0.5036
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.7,
+   "seed": 5
+  },
+  {
+   "auc": 0.5025,
+   "ci95": [
+    0.4964,
+    0.5087
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MCAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.9,
+   "seed": 5
+  },
+  {
+   "auc": 0.5019,
+   "ci95": [
+    0.4945,
+    0.5092
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 10092,
+   "rate": 0.1,
+   "seed": 5
+  },
+  {
+   "auc": 0.5038,
+   "ci95": [
+    0.4965,
+    0.5111
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 10092,
+   "rate": 0.3,
+   "seed": 5
+  },
+  {
+   "auc": 0.5027,
+   "ci95": [
+    0.4954,
+    0.51
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 10092,
+   "rate": 0.5,
+   "seed": 5
+  },
+  {
+   "auc": 0.4977,
+   "ci95": [
+    0.4904,
+    0.505
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 10092,
+   "rate": 0.7,
+   "seed": 5
+  },
+  {
+   "auc": 0.5056,
+   "ci95": [
+    0.4983,
+    0.513
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 10092,
+   "rate": 0.9,
+   "seed": 5
+  },
+  {
+   "auc": 0.4986,
+   "ci95": [
+    0.4913,
+    0.5059
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 10092,
+   "rate": 0.1,
+   "seed": 5
+  },
+  {
+   "auc": 0.501,
+   "ci95": [
+    0.4937,
+    0.5083
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 10092,
+   "rate": 0.3,
+   "seed": 5
+  },
+  {
+   "auc": 0.4902,
+   "ci95": [
+    0.4829,
+    0.4975
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "below 0.5",
+   "leak": true,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 10092,
+   "rate": 0.5,
+   "seed": 5
+  },
+  {
+   "auc": 0.4931,
+   "ci95": [
+    0.4857,
+    0.5004
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 10092,
+   "rate": 0.7,
+   "seed": 5
+  },
+  {
+   "auc": 0.5028,
+   "ci95": [
+    0.4955,
+    0.5101
+   ],
+   "cv": "StratifiedGroupKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 10092,
+   "rate": 0.9,
+   "seed": 5
+  }
+ ],
+ "E2_unmatched_control": [
+  {
+   "auc": 0.5604,
+   "ci95": [
+    0.5543,
+    0.5665
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.1,
+   "seed": 1
+  },
+  {
+   "auc": 0.5922,
+   "ci95": [
+    0.5863,
+    0.5981
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.3,
+   "seed": 1
+  },
+  {
+   "auc": 0.5968,
+   "ci95": [
+    0.5909,
+    0.6027
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.5,
+   "seed": 1
+  },
+  {
+   "auc": 0.5987,
+   "ci95": [
+    0.5928,
+    0.6046
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.7,
+   "seed": 1
+  },
+  {
+   "auc": 0.5937,
+   "ci95": [
+    0.5878,
+    0.5996
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 55,
+   "mechanism": "MAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.9,
+   "seed": 1
+  },
+  {
+   "auc": 0.9854,
+   "ci95": [
+    0.9843,
+    0.9865
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.1,
+   "seed": 1
+  },
+  {
+   "auc": 0.9985,
+   "ci95": [
+    0.9982,
+    0.9988
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.3,
+   "seed": 1
+  },
+  {
+   "auc": 0.9987,
+   "ci95": [
+    0.9983,
+    0.999
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.5,
+   "seed": 1
+  },
+  {
+   "auc": 0.9965,
+   "ci95": [
+    0.9959,
+    0.997
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.7,
+   "seed": 1
+  },
+  {
+   "auc": 0.9662,
+   "ci95": [
+    0.9645,
+    0.9679
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 55,
+   "mechanism": "MNAR",
+   "n_neg": 14615,
+   "n_pos": 20173,
+   "rate": 0.9,
+   "seed": 1
+  }
+ ],
+ "E3": [
+  {
+   "auc": 0.4943,
+   "ci95": [
+    0.4478,
+    0.5407
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.1,
+   "seed": 1,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.5754,
+   "ci95": [
+    0.5174,
+    0.6334
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 682,
+   "n_pos": 102,
+   "rate": 0.1,
+   "seed": 1,
+   "target": "family icedid vs rest"
+  },
+  {
+   "auc": 0.4689,
+   "ci95": [
+    0.3997,
+    0.5382
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 704,
+   "n_pos": 80,
+   "rate": 0.1,
+   "seed": 1,
+   "target": "family rare vs rest"
+  },
+  {
+   "auc": 0.5226,
+   "ci95": [
+    0.4264,
+    0.6187
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 747,
+   "n_pos": 37,
+   "rate": 0.1,
+   "seed": 1,
+   "target": "family egregor vs rest"
+  },
+  {
+   "auc": 0.431,
+   "ci95": [
+    0.3342,
+    0.5278
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 749,
+   "n_pos": 35,
+   "rate": 0.1,
+   "seed": 1,
+   "target": "family prometei vs rest"
+  },
+  {
+   "auc": 0.5016,
+   "ci95": [
+    0.4025,
+    0.6006
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 753,
+   "n_pos": 31,
+   "rate": 0.1,
+   "seed": 1,
+   "target": "family indigodrop vs rest"
+  },
+  {
+   "auc": 0.5237,
+   "ci95": [
+    0.4785,
+    0.5688
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.3,
+   "seed": 1,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.5142,
+   "ci95": [
+    0.4511,
+    0.5774
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 682,
+   "n_pos": 102,
+   "rate": 0.3,
+   "seed": 1,
+   "target": "family icedid vs rest"
+  },
+  {
+   "auc": 0.5437,
+   "ci95": [
+    0.4743,
+    0.613
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 704,
+   "n_pos": 80,
+   "rate": 0.3,
+   "seed": 1,
+   "target": "family rare vs rest"
+  },
+  {
+   "auc": 0.4961,
+   "ci95": [
+    0.4077,
+    0.5844
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 747,
+   "n_pos": 37,
+   "rate": 0.3,
+   "seed": 1,
+   "target": "family egregor vs rest"
+  },
+  {
+   "auc": 0.4793,
+   "ci95": [
+    0.3819,
+    0.5766
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 749,
+   "n_pos": 35,
+   "rate": 0.3,
+   "seed": 1,
+   "target": "family prometei vs rest"
+  },
+  {
+   "auc": 0.6039,
+   "ci95": [
+    0.5051,
+    0.7028
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 753,
+   "n_pos": 31,
+   "rate": 0.3,
+   "seed": 1,
+   "target": "family indigodrop vs rest"
+  },
+  {
+   "auc": 0.5164,
+   "ci95": [
+    0.4711,
+    0.5618
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.5,
+   "seed": 1,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.5017,
+   "ci95": [
+    0.4447,
+    0.5588
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 682,
+   "n_pos": 102,
+   "rate": 0.5,
+   "seed": 1,
+   "target": "family icedid vs rest"
+  },
+  {
+   "auc": 0.5197,
+   "ci95": [
+    0.4525,
+    0.587
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 704,
+   "n_pos": 80,
+   "rate": 0.5,
+   "seed": 1,
+   "target": "family rare vs rest"
+  },
+  {
+   "auc": 0.4973,
+   "ci95": [
+    0.4095,
+    0.5851
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 747,
+   "n_pos": 37,
+   "rate": 0.5,
+   "seed": 1,
+   "target": "family egregor vs rest"
+  },
+  {
+   "auc": 0.4818,
+   "ci95": [
+    0.3851,
+    0.5785
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 749,
+   "n_pos": 35,
+   "rate": 0.5,
+   "seed": 1,
+   "target": "family prometei vs rest"
+  },
+  {
+   "auc": 0.5156,
+   "ci95": [
+    0.4011,
+    0.6302
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 753,
+   "n_pos": 31,
+   "rate": 0.5,
+   "seed": 1,
+   "target": "family indigodrop vs rest"
+  },
+  {
+   "auc": 0.5658,
+   "ci95": [
+    0.52,
+    0.6116
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.7,
+   "seed": 1,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.41,
+   "ci95": [
+    0.352,
+    0.468
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "below 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 682,
+   "n_pos": 102,
+   "rate": 0.7,
+   "seed": 1,
+   "target": "family icedid vs rest"
+  },
+  {
+   "auc": 0.4373,
+   "ci95": [
+    0.3699,
+    0.5047
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 704,
+   "n_pos": 80,
+   "rate": 0.7,
+   "seed": 1,
+   "target": "family rare vs rest"
+  },
+  {
+   "auc": 0.5234,
+   "ci95": [
+    0.4158,
+    0.631
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 747,
+   "n_pos": 37,
+   "rate": 0.7,
+   "seed": 1,
+   "target": "family egregor vs rest"
+  },
+  {
+   "auc": 0.5833,
+   "ci95": [
+    0.489,
+    0.6775
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 749,
+   "n_pos": 35,
+   "rate": 0.7,
+   "seed": 1,
+   "target": "family prometei vs rest"
+  },
+  {
+   "auc": 0.2574,
+   "ci95": [
+    0.1744,
+    0.3403
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "below 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 753,
+   "n_pos": 31,
+   "rate": 0.7,
+   "seed": 1,
+   "target": "family indigodrop vs rest"
+  },
+  {
+   "auc": 0.4896,
+   "ci95": [
+    0.4411,
+    0.5382
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.9,
+   "seed": 1,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.4663,
+   "ci95": [
+    0.4039,
+    0.5287
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 682,
+   "n_pos": 102,
+   "rate": 0.9,
+   "seed": 1,
+   "target": "family icedid vs rest"
+  },
+  {
+   "auc": 0.464,
+   "ci95": [
+    0.3972,
+    0.5308
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 704,
+   "n_pos": 80,
+   "rate": 0.9,
+   "seed": 1,
+   "target": "family rare vs rest"
+  },
+  {
+   "auc": 0.4904,
+   "ci95": [
+    0.3972,
+    0.5836
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 747,
+   "n_pos": 37,
+   "rate": 0.9,
+   "seed": 1,
+   "target": "family egregor vs rest"
+  },
+  {
+   "auc": 0.5524,
+   "ci95": [
+    0.4442,
+    0.6606
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 749,
+   "n_pos": 35,
+   "rate": 0.9,
+   "seed": 1,
+   "target": "family prometei vs rest"
+  },
+  {
+   "auc": 0.5211,
+   "ci95": [
+    0.4296,
+    0.6126
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 753,
+   "n_pos": 31,
+   "rate": 0.9,
+   "seed": 1,
+   "target": "family indigodrop vs rest"
+  },
+  {
+   "auc": 0.5133,
+   "ci95": [
+    0.467,
+    0.5595
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.1,
+   "seed": 1,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.5915,
+   "ci95": [
+    0.5392,
+    0.6439
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 682,
+   "n_pos": 102,
+   "rate": 0.1,
+   "seed": 1,
+   "target": "family icedid vs rest"
+  },
+  {
+   "auc": 0.4299,
+   "ci95": [
+    0.3691,
+    0.4907
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "below 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 704,
+   "n_pos": 80,
+   "rate": 0.1,
+   "seed": 1,
+   "target": "family rare vs rest"
+  },
+  {
+   "auc": 0.6878,
+   "ci95": [
+    0.5852,
+    0.7905
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 747,
+   "n_pos": 37,
+   "rate": 0.1,
+   "seed": 1,
+   "target": "family egregor vs rest"
+  },
+  {
+   "auc": 0.5681,
+   "ci95": [
+    0.489,
+    0.6471
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 749,
+   "n_pos": 35,
+   "rate": 0.1,
+   "seed": 1,
+   "target": "family prometei vs rest"
+  },
+  {
+   "auc": 0.6838,
+   "ci95": [
+    0.599,
+    0.7685
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 753,
+   "n_pos": 31,
+   "rate": 0.1,
+   "seed": 1,
+   "target": "family indigodrop vs rest"
+  },
+  {
+   "auc": 0.4917,
+   "ci95": [
+    0.4471,
+    0.5363
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.3,
+   "seed": 1,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.5841,
+   "ci95": [
+    0.5308,
+    0.6373
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 682,
+   "n_pos": 102,
+   "rate": 0.3,
+   "seed": 1,
+   "target": "family icedid vs rest"
+  },
+  {
+   "auc": 0.5467,
+   "ci95": [
+    0.4841,
+    0.6092
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 704,
+   "n_pos": 80,
+   "rate": 0.3,
+   "seed": 1,
+   "target": "family rare vs rest"
+  },
+  {
+   "auc": 0.659,
+   "ci95": [
+    0.5668,
+    0.7513
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 747,
+   "n_pos": 37,
+   "rate": 0.3,
+   "seed": 1,
+   "target": "family egregor vs rest"
+  },
+  {
+   "auc": 0.5809,
+   "ci95": [
+    0.4936,
+    0.6682
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 749,
+   "n_pos": 35,
+   "rate": 0.3,
+   "seed": 1,
+   "target": "family prometei vs rest"
+  },
+  {
+   "auc": 0.686,
+   "ci95": [
+    0.5919,
+    0.78
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 753,
+   "n_pos": 31,
+   "rate": 0.3,
+   "seed": 1,
+   "target": "family indigodrop vs rest"
+  },
+  {
+   "auc": 0.5505,
+   "ci95": [
+    0.5047,
+    0.5963
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.5,
+   "seed": 1,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.4898,
+   "ci95": [
+    0.4248,
+    0.5547
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 682,
+   "n_pos": 102,
+   "rate": 0.5,
+   "seed": 1,
+   "target": "family icedid vs rest"
+  },
+  {
+   "auc": 0.4269,
+   "ci95": [
+    0.3624,
+    0.4915
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "below 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 704,
+   "n_pos": 80,
+   "rate": 0.5,
+   "seed": 1,
+   "target": "family rare vs rest"
+  },
+  {
+   "auc": 0.733,
+   "ci95": [
+    0.6631,
+    0.8029
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 747,
+   "n_pos": 37,
+   "rate": 0.5,
+   "seed": 1,
+   "target": "family egregor vs rest"
+  },
+  {
+   "auc": 0.4968,
+   "ci95": [
+    0.395,
+    0.5986
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 749,
+   "n_pos": 35,
+   "rate": 0.5,
+   "seed": 1,
+   "target": "family prometei vs rest"
+  },
+  {
+   "auc": 0.6956,
+   "ci95": [
+    0.6107,
+    0.7805
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 753,
+   "n_pos": 31,
+   "rate": 0.5,
+   "seed": 1,
+   "target": "family indigodrop vs rest"
+  },
+  {
+   "auc": 0.5153,
+   "ci95": [
+    0.4684,
+    0.5622
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.7,
+   "seed": 1,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.4975,
+   "ci95": [
+    0.4309,
+    0.5641
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 682,
+   "n_pos": 102,
+   "rate": 0.7,
+   "seed": 1,
+   "target": "family icedid vs rest"
+  },
+  {
+   "auc": 0.4732,
+   "ci95": [
+    0.4047,
+    0.5416
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 704,
+   "n_pos": 80,
+   "rate": 0.7,
+   "seed": 1,
+   "target": "family rare vs rest"
+  },
+  {
+   "auc": 0.7357,
+   "ci95": [
+    0.6863,
+    0.7851
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 747,
+   "n_pos": 37,
+   "rate": 0.7,
+   "seed": 1,
+   "target": "family egregor vs rest"
+  },
+  {
+   "auc": 0.5077,
+   "ci95": [
+    0.3948,
+    0.6205
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 749,
+   "n_pos": 35,
+   "rate": 0.7,
+   "seed": 1,
+   "target": "family prometei vs rest"
+  },
+  {
+   "auc": 0.6809,
+   "ci95": [
+    0.5765,
+    0.7853
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 753,
+   "n_pos": 31,
+   "rate": 0.7,
+   "seed": 1,
+   "target": "family indigodrop vs rest"
+  },
+  {
+   "auc": 0.5157,
+   "ci95": [
+    0.4693,
+    0.5621
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.9,
+   "seed": 1,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.5102,
+   "ci95": [
+    0.4469,
+    0.5736
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 682,
+   "n_pos": 102,
+   "rate": 0.9,
+   "seed": 1,
+   "target": "family icedid vs rest"
+  },
+  {
+   "auc": 0.4396,
+   "ci95": [
+    0.3643,
+    0.5148
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 704,
+   "n_pos": 80,
+   "rate": 0.9,
+   "seed": 1,
+   "target": "family rare vs rest"
+  },
+  {
+   "auc": 0.822,
+   "ci95": [
+    0.7765,
+    0.8675
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 747,
+   "n_pos": 37,
+   "rate": 0.9,
+   "seed": 1,
+   "target": "family egregor vs rest"
+  },
+  {
+   "auc": 0.5973,
+   "ci95": [
+    0.4914,
+    0.7033
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 749,
+   "n_pos": 35,
+   "rate": 0.9,
+   "seed": 1,
+   "target": "family prometei vs rest"
+  },
+  {
+   "auc": 0.5992,
+   "ci95": [
+    0.4808,
+    0.7176
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 753,
+   "n_pos": 31,
+   "rate": 0.9,
+   "seed": 1,
+   "target": "family indigodrop vs rest"
+  },
+  {
+   "auc": 0.9248,
+   "ci95": [
+    0.9026,
+    0.947
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.1,
+   "seed": 1,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.9871,
+   "ci95": [
+    0.9756,
+    0.9987
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 682,
+   "n_pos": 102,
+   "rate": 0.1,
+   "seed": 1,
+   "target": "family icedid vs rest"
+  },
+  {
+   "auc": 0.8416,
+   "ci95": [
+    0.796,
+    0.8872
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 704,
+   "n_pos": 80,
+   "rate": 0.1,
+   "seed": 1,
+   "target": "family rare vs rest"
+  },
+  {
+   "auc": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 747,
+   "n_pos": 37,
+   "rate": 0.1,
+   "seed": 1,
+   "target": "family egregor vs rest"
+  },
+  {
+   "auc": 0.9353,
+   "ci95": [
+    0.8712,
+    0.9995
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 749,
+   "n_pos": 35,
+   "rate": 0.1,
+   "seed": 1,
+   "target": "family prometei vs rest"
+  },
+  {
+   "auc": 0.9976,
+   "ci95": [
+    0.9937,
+    1.0014
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 753,
+   "n_pos": 31,
+   "rate": 0.1,
+   "seed": 1,
+   "target": "family indigodrop vs rest"
+  },
+  {
+   "auc": 0.8748,
+   "ci95": [
+    0.8476,
+    0.9021
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.3,
+   "seed": 1,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.9687,
+   "ci95": [
+    0.9517,
+    0.9858
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 682,
+   "n_pos": 102,
+   "rate": 0.3,
+   "seed": 1,
+   "target": "family icedid vs rest"
+  },
+  {
+   "auc": 0.7728,
+   "ci95": [
+    0.716,
+    0.8296
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 704,
+   "n_pos": 80,
+   "rate": 0.3,
+   "seed": 1,
+   "target": "family rare vs rest"
+  },
+  {
+   "auc": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 747,
+   "n_pos": 37,
+   "rate": 0.3,
+   "seed": 1,
+   "target": "family egregor vs rest"
+  },
+  {
+   "auc": 0.9335,
+   "ci95": [
+    0.8766,
+    0.9903
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 749,
+   "n_pos": 35,
+   "rate": 0.3,
+   "seed": 1,
+   "target": "family prometei vs rest"
+  },
+  {
+   "auc": 0.998,
+   "ci95": [
+    0.9943,
+    1.0018
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 753,
+   "n_pos": 31,
+   "rate": 0.3,
+   "seed": 1,
+   "target": "family indigodrop vs rest"
+  },
+  {
+   "auc": 0.8723,
+   "ci95": [
+    0.8452,
+    0.8994
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.5,
+   "seed": 1,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.955,
+   "ci95": [
+    0.937,
+    0.973
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 682,
+   "n_pos": 102,
+   "rate": 0.5,
+   "seed": 1,
+   "target": "family icedid vs rest"
+  },
+  {
+   "auc": 0.5843,
+   "ci95": [
+    0.517,
+    0.6517
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 704,
+   "n_pos": 80,
+   "rate": 0.5,
+   "seed": 1,
+   "target": "family rare vs rest"
+  },
+  {
+   "auc": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 747,
+   "n_pos": 37,
+   "rate": 0.5,
+   "seed": 1,
+   "target": "family egregor vs rest"
+  },
+  {
+   "auc": 0.9116,
+   "ci95": [
+    0.8335,
+    0.9897
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 749,
+   "n_pos": 35,
+   "rate": 0.5,
+   "seed": 1,
+   "target": "family prometei vs rest"
+  },
+  {
+   "auc": 0.9964,
+   "ci95": [
+    0.9902,
+    1.0026
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 753,
+   "n_pos": 31,
+   "rate": 0.5,
+   "seed": 1,
+   "target": "family indigodrop vs rest"
+  },
+  {
+   "auc": 0.8273,
+   "ci95": [
+    0.7945,
+    0.86
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.7,
+   "seed": 1,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.9279,
+   "ci95": [
+    0.9058,
+    0.9501
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 682,
+   "n_pos": 102,
+   "rate": 0.7,
+   "seed": 1,
+   "target": "family icedid vs rest"
+  },
+  {
+   "auc": 0.6418,
+   "ci95": [
+    0.5791,
+    0.7046
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 704,
+   "n_pos": 80,
+   "rate": 0.7,
+   "seed": 1,
+   "target": "family rare vs rest"
+  },
+  {
+   "auc": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 747,
+   "n_pos": 37,
+   "rate": 0.7,
+   "seed": 1,
+   "target": "family egregor vs rest"
+  },
+  {
+   "auc": 0.8985,
+   "ci95": [
+    0.8164,
+    0.9805
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 749,
+   "n_pos": 35,
+   "rate": 0.7,
+   "seed": 1,
+   "target": "family prometei vs rest"
+  },
+  {
+   "auc": 0.9716,
+   "ci95": [
+    0.944,
+    0.9991
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 753,
+   "n_pos": 31,
+   "rate": 0.7,
+   "seed": 1,
+   "target": "family indigodrop vs rest"
+  },
+  {
+   "auc": 0.7907,
+   "ci95": [
+    0.7542,
+    0.8272
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.9,
+   "seed": 1,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.8501,
+   "ci95": [
+    0.8148,
+    0.8854
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 682,
+   "n_pos": 102,
+   "rate": 0.9,
+   "seed": 1,
+   "target": "family icedid vs rest"
+  },
+  {
+   "auc": 0.5458,
+   "ci95": [
+    0.4786,
+    0.613
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 704,
+   "n_pos": 80,
+   "rate": 0.9,
+   "seed": 1,
+   "target": "family rare vs rest"
+  },
+  {
+   "auc": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 747,
+   "n_pos": 37,
+   "rate": 0.9,
+   "seed": 1,
+   "target": "family egregor vs rest"
+  },
+  {
+   "auc": 0.9131,
+   "ci95": [
+    0.836,
+    0.9902
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 749,
+   "n_pos": 35,
+   "rate": 0.9,
+   "seed": 1,
+   "target": "family prometei vs rest"
+  },
+  {
+   "auc": 0.9499,
+   "ci95": [
+    0.9133,
+    0.9865
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 753,
+   "n_pos": 31,
+   "rate": 0.9,
+   "seed": 1,
+   "target": "family indigodrop vs rest"
+  },
+  {
+   "auc": 0.4518,
+   "ci95": [
+    0.4064,
+    0.4972
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "below 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.1,
+   "seed": 2,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.5024,
+   "ci95": [
+    0.4556,
+    0.5491
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.3,
+   "seed": 2,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.4962,
+   "ci95": [
+    0.4488,
+    0.5436
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.5,
+   "seed": 2,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.5034,
+   "ci95": [
+    0.4555,
+    0.5512
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.7,
+   "seed": 2,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.4799,
+   "ci95": [
+    0.4346,
+    0.5252
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.9,
+   "seed": 2,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.5126,
+   "ci95": [
+    0.4671,
+    0.5582
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.1,
+   "seed": 2,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.4958,
+   "ci95": [
+    0.45,
+    0.5416
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.3,
+   "seed": 2,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.4636,
+   "ci95": [
+    0.4181,
+    0.509
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.5,
+   "seed": 2,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.5009,
+   "ci95": [
+    0.4552,
+    0.5467
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.7,
+   "seed": 2,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.4768,
+   "ci95": [
+    0.4308,
+    0.5228
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.9,
+   "seed": 2,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.9205,
+   "ci95": [
+    0.8986,
+    0.9424
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.1,
+   "seed": 2,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.8837,
+   "ci95": [
+    0.8574,
+    0.9101
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.3,
+   "seed": 2,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.8401,
+   "ci95": [
+    0.8097,
+    0.8705
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.5,
+   "seed": 2,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.8392,
+   "ci95": [
+    0.8081,
+    0.8703
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.7,
+   "seed": 2,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.8126,
+   "ci95": [
+    0.7778,
+    0.8473
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.9,
+   "seed": 2,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.5049,
+   "ci95": [
+    0.4592,
+    0.5505
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.1,
+   "seed": 3,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.5161,
+   "ci95": [
+    0.4707,
+    0.5615
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.3,
+   "seed": 3,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.4884,
+   "ci95": [
+    0.4424,
+    0.5343
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.5,
+   "seed": 3,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.5508,
+   "ci95": [
+    0.5049,
+    0.5967
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.7,
+   "seed": 3,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.5274,
+   "ci95": [
+    0.4827,
+    0.572
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.9,
+   "seed": 3,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.4493,
+   "ci95": [
+    0.4038,
+    0.4948
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "below 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.1,
+   "seed": 3,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.5476,
+   "ci95": [
+    0.5023,
+    0.5929
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.3,
+   "seed": 3,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.5038,
+   "ci95": [
+    0.4574,
+    0.5501
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.5,
+   "seed": 3,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.5086,
+   "ci95": [
+    0.4631,
+    0.554
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.7,
+   "seed": 3,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.5079,
+   "ci95": [
+    0.4613,
+    0.5545
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.9,
+   "seed": 3,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.9136,
+   "ci95": [
+    0.8908,
+    0.9365
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.1,
+   "seed": 3,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.8922,
+   "ci95": [
+    0.8671,
+    0.9173
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.3,
+   "seed": 3,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.8624,
+   "ci95": [
+    0.8338,
+    0.8911
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.5,
+   "seed": 3,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.8339,
+   "ci95": [
+    0.8022,
+    0.8655
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.7,
+   "seed": 3,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.8255,
+   "ci95": [
+    0.7923,
+    0.8587
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.9,
+   "seed": 3,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.4989,
+   "ci95": [
+    0.4526,
+    0.5452
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.1,
+   "seed": 4,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.5146,
+   "ci95": [
+    0.4678,
+    0.5615
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.3,
+   "seed": 4,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.5622,
+   "ci95": [
+    0.516,
+    0.6083
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.5,
+   "seed": 4,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.4803,
+   "ci95": [
+    0.4335,
+    0.527
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.7,
+   "seed": 4,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.588,
+   "ci95": [
+    0.5426,
+    0.6334
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.9,
+   "seed": 4,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.4868,
+   "ci95": [
+    0.4405,
+    0.533
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.1,
+   "seed": 4,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.4724,
+   "ci95": [
+    0.4255,
+    0.5194
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.3,
+   "seed": 4,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.4686,
+   "ci95": [
+    0.4243,
+    0.5129
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.5,
+   "seed": 4,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.4465,
+   "ci95": [
+    0.4007,
+    0.4922
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "below 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.7,
+   "seed": 4,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.489,
+   "ci95": [
+    0.4425,
+    0.5354
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.9,
+   "seed": 4,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.9154,
+   "ci95": [
+    0.8926,
+    0.9383
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.1,
+   "seed": 4,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.8849,
+   "ci95": [
+    0.8578,
+    0.912
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.3,
+   "seed": 4,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.8538,
+   "ci95": [
+    0.8239,
+    0.8838
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.5,
+   "seed": 4,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.8388,
+   "ci95": [
+    0.8063,
+    0.8713
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.7,
+   "seed": 4,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.815,
+   "ci95": [
+    0.7808,
+    0.8493
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.9,
+   "seed": 4,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.4504,
+   "ci95": [
+    0.4048,
+    0.4959
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "below 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.1,
+   "seed": 5,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.5451,
+   "ci95": [
+    0.5003,
+    0.5899
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.3,
+   "seed": 5,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.4745,
+   "ci95": [
+    0.4298,
+    0.5191
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.5,
+   "seed": 5,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.4618,
+   "ci95": [
+    0.416,
+    0.5076
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.7,
+   "seed": 5,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.5256,
+   "ci95": [
+    0.4804,
+    0.5707
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MCAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.9,
+   "seed": 5,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.5173,
+   "ci95": [
+    0.4712,
+    0.5633
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.1,
+   "seed": 5,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.4352,
+   "ci95": [
+    0.3896,
+    0.4808
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "below 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.3,
+   "seed": 5,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.4854,
+   "ci95": [
+    0.4387,
+    0.532
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.5,
+   "seed": 5,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.5078,
+   "ci95": [
+    0.463,
+    0.5527
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.7,
+   "seed": 5,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.536,
+   "ci95": [
+    0.4891,
+    0.5829
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "includes 0.5",
+   "leak": false,
+   "mask_columns": 2383,
+   "mechanism": "MAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.9,
+   "seed": 5,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.9228,
+   "ci95": [
+    0.9024,
+    0.9432
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.1,
+   "seed": 5,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.8813,
+   "ci95": [
+    0.8551,
+    0.9076
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.3,
+   "seed": 5,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.8507,
+   "ci95": [
+    0.8216,
+    0.8798
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.5,
+   "seed": 5,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.8293,
+   "ci95": [
+    0.7971,
+    0.8615
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.7,
+   "seed": 5,
+   "target": "novel family"
+  },
+  {
+   "auc": 0.8145,
+   "ci95": [
+    0.78,
+    0.849
+   ],
+   "cv": "StratifiedKFold",
+   "direction": "above 0.5",
+   "leak": true,
+   "mask_columns": 2383,
+   "mechanism": "MNAR",
+   "n_neg": 578,
+   "n_pos": 206,
+   "rate": 0.9,
+   "seed": 5,
+   "target": "novel family"
+  }
+ ],
+ "summary": {
+  "ci_excludes_0.5": 86,
+  "ci_within_0.45_0.55": 79,
+  "excluding_by_group": {
+   "E1|family assignment (label-blind)": 1,
+   "E2|MCAR": 2,
+   "E2|MNAR": 5,
+   "E3|MAR": 18,
+   "E3|MCAR": 11,
+   "E3|MNAR": 49
+  },
+  "tests": 230
+ },
+ "utc": "2026-12-11T20:33:11Z"
+}

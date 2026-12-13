@@ -1,0 +1,92 @@
+condition,column,unit_id,Comp_main,UR
+E1 · clean,incident 1,6c3528baefc60db6,0.0,1.0
+E1 · clean,incident 2,8672464ba365d5b4,0.0,1.0
+E1 · clean,incident 3,a36878f7f3df3b86,0.25,0.1666666666666666
+E1 · clean,incident 4,d235c0e3a04960a5,0.0,0.7142857142857143
+"E1 · T1685.005 log clearing, ind. kept",incident 1,6c3528baefc60db6,0.6666666666666666,0.3333333333333333
+"E1 · T1685.005 log clearing, ind. kept",incident 2,8672464ba365d5b4,0.0,0.6
+"E1 · T1685.005 log clearing, ind. kept",incident 3,a36878f7f3df3b86,0.25,0.0833333333333333
+"E1 · T1685.005 log clearing, ind. kept",incident 4,d235c0e3a04960a5,nan,nan
+"E1 · T1685.005 log clearing, ind. removed",incident 1,6c3528baefc60db6,0.0,0.8571428571428571
+"E1 · T1685.005 log clearing, ind. removed",incident 2,8672464ba365d5b4,0.0,0.4444444444444444
+"E1 · T1685.005 log clearing, ind. removed",incident 3,a36878f7f3df3b86,0.25,0.0833333333333333
+"E1 · T1685.005 log clearing, ind. removed",incident 4,d235c0e3a04960a5,nan,nan
+"E1 · T1070.004 log deleted, ind. removed",incident 1,6c3528baefc60db6,0.0,nan
+"E1 · T1070.004 log deleted, ind. removed",incident 2,8672464ba365d5b4,0.0,nan
+"E1 · T1070.004 log deleted, ind. removed",incident 3,a36878f7f3df3b86,0.0833333333333333,0.3636363636363636
+"E1 · T1070.004 log deleted, ind. removed",incident 4,d235c0e3a04960a5,0.0,nan
+"E1 · T1685.001 event log off, ind. kept",incident 1,6c3528baefc60db6,nan,nan
+"E1 · T1685.001 event log off, ind. kept",incident 2,8672464ba365d5b4,nan,nan
+"E1 · T1685.001 event log off, ind. kept",incident 3,a36878f7f3df3b86,0.1666666666666666,0.2222222222222222
+"E1 · T1685.001 event log off, ind. kept",incident 4,d235c0e3a04960a5,0.0,0.6666666666666666
+"E1 · T1685.001 event log off, ind. removed",incident 1,6c3528baefc60db6,nan,nan
+"E1 · T1685.001 event log off, ind. removed",incident 2,8672464ba365d5b4,nan,nan
+"E1 · T1685.001 event log off, ind. removed",incident 3,a36878f7f3df3b86,0.25,0.3333333333333333
+"E1 · T1685.001 event log off, ind. removed",incident 4,d235c0e3a04960a5,0.0,nan
+"E1 · T1685 Sysmon off, ind. kept",incident 1,6c3528baefc60db6,0.0,0.625
+"E1 · T1685 Sysmon off, ind. kept",incident 2,8672464ba365d5b4,0.0,1.0
+"E1 · T1685 Sysmon off, ind. kept",incident 3,a36878f7f3df3b86,0.25,0.0833333333333333
+"E1 · T1685 Sysmon off, ind. kept",incident 4,d235c0e3a04960a5,0.6,0.4285714285714285
+"E1 · T1685 Sysmon off, ind. removed",incident 1,6c3528baefc60db6,0.0,0.8333333333333334
+"E1 · T1685 Sysmon off, ind. removed",incident 2,8672464ba365d5b4,0.0,0.6666666666666666
+"E1 · T1685 Sysmon off, ind. removed",incident 3,a36878f7f3df3b86,0.0,0.875
+"E1 · T1685 Sysmon off, ind. removed",incident 4,d235c0e3a04960a5,0.6,0.4285714285714285
+"E1 · T1070.006 timestomp, ind. kept",incident 1,6c3528baefc60db6,nan,nan
+"E1 · T1070.006 timestomp, ind. kept",incident 2,8672464ba365d5b4,nan,nan
+"E1 · T1070.006 timestomp, ind. kept",incident 3,a36878f7f3df3b86,0.0,0.875
+"E1 · T1070.006 timestomp, ind. kept",incident 4,d235c0e3a04960a5,nan,nan
+"E1 · T1070.006 timestomp, ind. removed",incident 1,6c3528baefc60db6,nan,nan
+"E1 · T1070.006 timestomp, ind. removed",incident 2,8672464ba365d5b4,nan,nan
+"E1 · T1070.006 timestomp, ind. removed",incident 3,a36878f7f3df3b86,0.0,0.875
+"E1 · T1070.006 timestomp, ind. removed",incident 4,d235c0e3a04960a5,nan,nan
+E2 · clean,incident 1,1858c1a12c3f84bf,0.3333333333333333,0.25
+E2 · clean,incident 2,7db89575a6b88f58,0.3333333333333333,0.4166666666666667
+E2 · clean,incident 3,a1c82cc87d1cc2e4,0.1666666666666666,0.0833333333333333
+E2 · clean,incident 4,d755bf51890b0b00,0.0,0.3636363636363636
+E2 · T1014 drop,incident 1,1858c1a12c3f84bf,0.1666666666666666,0.1666666666666666
+E2 · T1014 drop,incident 2,7db89575a6b88f58,0.0,0.4166666666666667
+E2 · T1014 drop,incident 3,a1c82cc87d1cc2e4,0.0,0.25
+E2 · T1014 drop,incident 4,d755bf51890b0b00,0.0,0.4166666666666667
+E2 · T1014 tamper,incident 1,1858c1a12c3f84bf,0.1666666666666666,0.25
+E2 · T1014 tamper,incident 2,7db89575a6b88f58,0.0,0.1666666666666666
+E2 · T1014 tamper,incident 3,a1c82cc87d1cc2e4,0.0,0.0833333333333333
+E2 · T1014 tamper,incident 4,d755bf51890b0b00,0.0,0.5
+E2 · T1055 drop,incident 1,1858c1a12c3f84bf,0.3333333333333333,0.0833333333333333
+E2 · T1055 drop,incident 2,7db89575a6b88f58,0.1666666666666666,0.4
+E2 · T1055 drop,incident 3,a1c82cc87d1cc2e4,0.0,0.4
+E2 · T1055 drop,incident 4,d755bf51890b0b00,0.0,0.1
+E2 · T1055 tamper,incident 1,1858c1a12c3f84bf,0.3333333333333333,0.25
+E2 · T1055 tamper,incident 2,7db89575a6b88f58,0.5,0.1666666666666666
+E2 · T1055 tamper,incident 3,a1c82cc87d1cc2e4,0.0,0.375
+E2 · T1055 tamper,incident 4,d755bf51890b0b00,0.0,0.5
+E2 · T1055.012 drop,incident 1,1858c1a12c3f84bf,0.5,0.5833333333333334
+E2 · T1055.012 drop,incident 2,7db89575a6b88f58,0.5,0.25
+E2 · T1055.012 drop,incident 3,a1c82cc87d1cc2e4,0.0,0.4
+E2 · T1055.012 drop,incident 4,d755bf51890b0b00,0.0,0.3636363636363636
+E2 · T1055.012 tamper,incident 1,1858c1a12c3f84bf,0.3333333333333333,0.1666666666666666
+E2 · T1055.012 tamper,incident 2,7db89575a6b88f58,0.3333333333333333,0.0833333333333333
+E2 · T1055.012 tamper,incident 3,a1c82cc87d1cc2e4,0.0,0.4545454545454545
+E2 · T1055.012 tamper,incident 4,d755bf51890b0b00,0.0,0.25
+E2 · T1564 drop,incident 1,1858c1a12c3f84bf,0.1666666666666666,0.1666666666666666
+E2 · T1564 drop,incident 2,7db89575a6b88f58,0.3333333333333333,0.0833333333333333
+E2 · T1564 drop,incident 3,a1c82cc87d1cc2e4,0.0,0.0833333333333333
+E2 · T1564 drop,incident 4,d755bf51890b0b00,0.0,0.25
+E2 · T1564 tamper,incident 1,1858c1a12c3f84bf,0.1666666666666666,0.25
+E2 · T1564 tamper,incident 2,7db89575a6b88f58,0.3333333333333333,0.0
+E2 · T1564 tamper,incident 3,a1c82cc87d1cc2e4,0.0,0.1666666666666666
+E2 · T1564 tamper,incident 4,d755bf51890b0b00,0.0,0.0833333333333333
+E3 · clean,incident 1,5376c0271a9f81fd,0.1666666666666666,0.1
+E3 · clean,incident 2,aa883e1a9b2dfb47,0.0,0.8
+E3 · clean,incident 3,c9eaada2494b0420,0.0,0.75
+E3 · T1027 drop,incident 1,5376c0271a9f81fd,0.1666666666666666,0.1666666666666666
+E3 · T1027 drop,incident 2,aa883e1a9b2dfb47,0.0,0.9090909090909092
+E3 · T1027 drop,incident 3,c9eaada2494b0420,0.0,0.8
+E3 · T1027 tamper,incident 1,5376c0271a9f81fd,0.0,1.0
+E3 · T1027 tamper,incident 2,aa883e1a9b2dfb47,0.0,0.875
+E3 · T1027 tamper,incident 3,c9eaada2494b0420,0.0,1.0
+E3 · T1027.002 drop,incident 1,5376c0271a9f81fd,0.1666666666666666,0.0
+E3 · T1027.002 drop,incident 2,aa883e1a9b2dfb47,0.0,0.5454545454545454
+E3 · T1027.002 drop,incident 3,c9eaada2494b0420,0.0,0.5
+E3 · T1027.002 tamper,incident 1,5376c0271a9f81fd,0.0,1.0
+E3 · T1027.002 tamper,incident 2,aa883e1a9b2dfb47,0.0,0.9
+E3 · T1027.002 tamper,incident 3,c9eaada2494b0420,0.0,1.0

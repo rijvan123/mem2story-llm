@@ -1,0 +1,89 @@
+{
+ "MannWhitney_Comp_main_linux_vs_windows": {
+  "U": 1754.5,
+  "diff_means": -0.08461992583918812,
+  "n_linux": 61,
+  "n_windows": 80,
+  "p": 3.267093014585903e-05
+ },
+ "MannWhitney_UR_linux_vs_windows": {
+  "U": 379.5,
+  "diff_means": 0.22209595959595974,
+  "n_linux": 6,
+  "n_windows": 80,
+  "p": 0.018256633192354745
+ },
+ "MannWhitney_U_main_linux_vs_windows": {
+  "U": 2165.5,
+  "diff_means": -0.1375,
+  "n_linux": 61,
+  "n_windows": 80,
+  "p": 0.007104063943356367
+ },
+ "design": "Scope anchor: Linux and cloud logs in D1 appear only in this labelled check. The Sysmon-for-Linux incidents of the D1 test period (all 61 descriptors dated 2025-2026 whose Linux Sysmon files are at most 20 MB) are fetched at the pinned D1 commit with the S4 LFS fetcher (SHA-256 equal to the pointer oid). Events are parsed by the unchanged E1 parser; the Linux-Sysmon channel is read as Sysmon because Sysmon for Linux writes the same event schema. Facts come from the unchanged extractor against the Windows training-period quantiles. The E1 encoder and detectors are Windows-only, so no findings are given to the narrator (findings section empty). Narration: proposed framework, Gemma 4 E2B Q8_0, seed 1, T1 template, citation grammar, 3 ATT&CK passages (Windows-only corpus, unchanged). Validation: the unchanged V1, V2, V4, V5, quote check and V3, decision rule (14) with the E1 threshold tau-hat at alpha = 0.05 from the main calibration. Reference labels: the independent labeller on the cited facts (own) and on all facts (all); the descriptor's ATT&CK v20.1 labels for the label checks.",
+ "incident_table": "results/xplat/xplat_incidents.csv",
+ "linux": {
+  "Comp_main_ci95": [
+   0.0,
+   0.022950819672131147
+  ],
+  "Comp_main_mean": 0.008743169398907104,
+  "FactP_validated_pooled": 1.0,
+  "UR_ci95": [
+   0.7331349206349206,
+   0.9166666666666666
+  ],
+  "UR_mean": 0.8303571428571429,
+  "abstention_share": 0.9672131147540983,
+  "claims": 48,
+  "coverage_mean": 0.03935185185185185,
+  "decisions": {
+   "unsupported": 9,
+   "validated": 2,
+   "withheld": 37
+  },
+  "empty_narratives": 55,
+  "incidents": 61,
+  "set": "Linux Sysmon, D1 2025-2026 (cross-platform)",
+  "unsupported_delivered_ci95": [
+   0.0,
+   0.0
+  ],
+  "unsupported_delivered_per_narrative": 0.0
+ },
+ "linux_technique_stated_true": 0,
+ "linux_windows_wording_claims": 2,
+ "linux_windows_wording_validated": 0,
+ "tau_E1_alpha_0.05": 0.04281210899353027,
+ "utc": "2026-12-12T04:34:12Z",
+ "windows": {
+  "Comp_main_ci95": [
+   0.06169568452380952,
+   0.1269345238095238
+  ],
+  "Comp_main_mean": 0.09336309523809523,
+  "FactP_validated_pooled": 0.8904109589041096,
+  "UR_ci95": [
+   0.5544208040223665,
+   0.6610522073412697
+  ],
+  "UR_mean": 0.6082611832611832,
+  "abstention_share": 0.475,
+  "claims": 571,
+  "coverage_mean": 0.1206335678210678,
+  "decisions": {
+   "unsupported": 142,
+   "validated": 73,
+   "withheld": 356
+  },
+  "empty_narratives": 0,
+  "incidents": 80,
+  "set": "Windows E1 test incidents, D1 2025-2026 (main run)",
+  "unsupported_delivered_ci95": [
+   0.05,
+   0.2375
+  ],
+  "unsupported_delivered_per_narrative": 0.1375
+ },
+ "windows_wording_claims_in_windows_narratives": 138
+}

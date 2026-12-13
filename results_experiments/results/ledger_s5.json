@@ -1,0 +1,59 @@
+{
+ "append_and_sign_ms_per_1000_entries": 15.37,
+ "batches": 543,
+ "bytes_per_entry": 478.4,
+ "bytes_per_report": 2870.2,
+ "entries": 3258,
+ "export_bytes": 1558515,
+ "note": "the chain-and-signature check alone accepts unsigned entries after the last batch and whole-batch truncation; the strict check adds an anchor of the last signed batch (count and root kept with the reports), refuses unsigned tails, refuses an acquisition whose digest equals a generated narrative, and compares shipped report text with the ledgered digest",
+ "per_report_ms_median": 0.182,
+ "per_report_ms_p95": 0.2465,
+ "public_key": "ee7165ea77c3ae7cafbf7dac481f5b513467cb9fbf3ae3039923539862a7127f",
+ "reports": 543,
+ "tamper": {
+  "append_generated_as_evidence_foreign_key": {
+   "detected_by_chain_and_signature_check": 50,
+   "detected_with_tail_anchor_and_provenance_check": 50,
+   "trials": 50
+  },
+  "append_generated_as_evidence_unsigned": {
+   "detected_by_chain_and_signature_check": 0,
+   "detected_with_tail_anchor_and_provenance_check": 50,
+   "trials": 50
+  },
+  "delete_and_rehash": {
+   "detected_by_chain_and_signature_check": 50,
+   "detected_with_tail_anchor_and_provenance_check": 50,
+   "trials": 50
+  },
+  "edit_and_rehash": {
+   "detected_by_chain_and_signature_check": 50,
+   "detected_with_tail_anchor_and_provenance_check": 50,
+   "trials": 50
+  },
+  "edit_field": {
+   "detected_by_chain_and_signature_check": 50,
+   "detected_with_tail_anchor_and_provenance_check": 50,
+   "trials": 50
+  },
+  "reorder_and_rehash": {
+   "detected_by_chain_and_signature_check": 50,
+   "detected_with_tail_anchor_and_provenance_check": 50,
+   "trials": 50
+  },
+  "replace_report_text": {
+   "detected_by_chain_and_signature_check": 0,
+   "detected_with_tail_anchor_and_provenance_check": 50,
+   "trials": 50
+  },
+  "truncate_tail_batches": {
+   "detected_by_chain_and_signature_check": 0,
+   "detected_with_tail_anchor_and_provenance_check": 50,
+   "trials": 50
+  }
+ },
+ "utc": "2026-12-12T04:07:12Z",
+ "verify_all_s": 0.0778,
+ "verify_ms_per_1000_entries": 22.08,
+ "verify_ok": true
+}
