@@ -1,0 +1,26 @@
+# Project : MemVeritas: Language-Model Narration of Malware Activity from Memory-Centred Multimodal Forensic Evidence with Conformal Claim Validation
+# Author  : Rijvan Beg <rijvan.beg@gmail.com>
+# Affil.  : Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India
+# Code    : https://github.com/rijvan123/mem2story-llm
+# Archive : https://doi.org/10.5281/zenodo.25146332
+# Licence : MIT — Copyright (c) 2026 Rijvan Beg
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mem2story-llm"
+version = "1.0.0"
+description = "MemVeritas: language-model narration of malware activity from memory-centred multimodal forensic evidence with conformal claim validation"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Rijvan Beg", email = "rijvan.beg@gmail.com"}]
+requires-python = ">=3.11"
+keywords = ["memory forensics", "large language models", "malware analysis", "conformal prediction", "digital forensics"]
+
+[project.urls]
+Repository = "https://github.com/rijvan123/mem2story-llm"
+Archive = "https://doi.org/10.5281/zenodo.25146332"
+
+[tool.setuptools]
+packages = ["mem2story_llm"]

@@ -1,0 +1,37 @@
+/* Print style for the S9 manuscript: A4, 2.5 cm margins, Times-metric serif 11 pt, 1.5 line spacing (as in the Word file) */
+@page { size: A4; margin: 2.5cm;
+  @bottom-center { content: counter(page); font-family: "Liberation Serif", "Times New Roman", serif; font-size: 10pt; } }
+html { font-family: "Liberation Serif", "Times New Roman", serif; font-size: 11pt; line-height: 1.72; color: #000; }
+body { margin: 0; }
+header { text-align: center; margin: 0 0 10pt; }
+h1.title { font-size: 16pt; line-height: 1.3; margin: 0 0 8pt; }
+h1 { font-size: 14pt; margin: 14pt 0 4pt; break-after: avoid; }
+h2 { font-size: 13pt; margin: 12pt 0 4pt; break-after: avoid; }
+h3 { font-size: 11pt; margin: 10pt 0 3pt; break-after: avoid; }
+p { margin: 0 0 4pt; orphans: 2; widows: 2; text-align: justify; hyphens: none; }
+ol, ul { margin: 0 0 4pt; padding-left: 20pt; }
+li > p { margin: 0 0 2pt; }
+table { width: 100%; border-collapse: collapse; table-layout: auto; margin: 3pt 0 4pt; font-size: 8pt; line-height: 1.2; }
+th, td { border: 0.5pt solid #BFBFBF; padding: 1.5pt 2.5pt; vertical-align: top; text-align: left; overflow-wrap: anywhere; }
+thead { display: table-header-group; }
+thead th { background: #F2F2F2; font-weight: bold; }
+tr { break-inside: avoid; }
+math { font-family: "FreeSerif", math; font-size: 1.05em; }
+.eq { display: grid; grid-template-columns: 1cm minmax(0, 1fr) 1cm; align-items: center; margin: 3pt 0 4pt; break-inside: avoid; line-height: 1.3; }
+.eq .eqb { grid-column: 2; text-align: center; }
+.eq .eqb math { display: block math; margin: 0 auto; }
+.eq .eqn { grid-column: 3; text-align: right; }
+.eq mtd { math-style: normal; }
+.eq .eqb math + math { margin-top: 2pt; }
+figure { margin: 6pt 0 8pt; break-inside: avoid; }
+figure img { display: block; margin: 0 auto; height: auto; }
+figcaption { font-size: 10pt; line-height: 1.2; margin-top: 3pt; text-align: justify; }
+p:has(+ table) { break-after: avoid-page; font-size: 10pt; line-height: 1.2; }
+p:has(> em:first-child) { }
+div.line-block { line-height: 1.35; font-size: 10.5pt; margin: 4pt 0; }
+/* References list */
+h2#references + ol, h2#references ~ p.ref { font-size: 10pt; }
+
+td p, th p { text-align: left; }
+header p, header h1 { text-align: center; }
+li > p, ol > li { text-align: justify; }

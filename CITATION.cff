@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "MemVeritas: Language-Model Narration of Malware Activity from Memory-Centred Multimodal Forensic Evidence with Conformal Claim Validation"
+type: software
+authors:
+  - family-names: Beg
+    given-names: Rijvan
+    email: rijvan.beg@gmail.com
+    affiliation: "Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India"
+repository-code: "https://github.com/rijvan123/mem2story-llm"
+doi: 10.5281/zenodo.25146332
+license: MIT
+version: 1.0.0
+date-released: "2026-12-13"
+keywords:
+  - memory forensics
+  - large language models
+  - malware analysis
+  - grounded text generation
+  - evidence validation
+  - digital forensics

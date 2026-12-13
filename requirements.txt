@@ -1,0 +1,31 @@
+# S4 harness, Python 3.13.18, CPU only (4 vCPUs, 15 GiB RAM). Versions as installed and used at S4.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+xgboost==3.4.1
+shap==0.54.1
+torch==2.15.0
+transformers==5.27.0
+tokenizers==0.23.3
+safetensors==0.8.0
+peft==0.22.0
+Jinja2==3.1.6               # chat templates (transformers apply_chat_template, LoRA timing)
+MarkupSafe==3.0.4
+accelerate==1.16.0
+huggingface_hub==2.6.0
+hf-xet==1.8.0
+fsspec==2026.9.0            # HfFileSystem range reads for the O1 sample (acquire/fetch_o1.py)
+matplotlib==3.11.2
+python-evtx==0.8.1
+PyYAML==6.0.1
+cryptography==50.0.1
+psutil==7.2.2
+joblib==1.6.0
+pyarrow==26.0.1
+lxml==6.1.3
+protobuf==7.36.1
+# Not a pip package: llama.cpp built from source at commit d2640767401fd480bd939b18209b460b57a648a4
+# (cmake -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=ON -DLLAMA_CURL=OFF; targets llama-server, llama-cli,
+#  llama-quantize, llama-tokenize); see acquire/build_llamacpp.sh.

@@ -1,0 +1,347 @@
+{
+ "C004": {
+  "ref": "Kara, \u0130. Fileless malware threats: Recent advances, analysis approach through memory forensics and research challenges. Expert Syst. Appl. 214, 119133 (2023).",
+  "doi": "10.1016/j.eswa.2022.119133",
+  "why": "Fileless malware and memory analysis"
+ },
+ "C005": {
+  "ref": "Liu, J. et al. MRm-DLDet: a memory-resident malware detection framework based on memory forensics and deep neural network. Cybersecurity 6, 21 (2023).",
+  "doi": "10.1186/s42400-023-00157-w",
+  "why": "Image-based memory detection; random split"
+ },
+ "C006": {
+  "ref": "Alani, M. M., Mashatan, A. & Miri, A. XMal: A lightweight memory-based explainable obfuscated-malware detector. Comput. Secur. 133, 103409 (2023).",
+  "doi": "10.1016/j.cose.2023.103409",
+  "why": "Five-feature detector with SHAP"
+ },
+ "C007": {
+  "ref": "Ottmann, J., Breitinger, F. & Freiling, F. An Experimental Assessment of Inconsistencies in Memory Forensics. ACM Trans. Priv. Secur. 27, 1\u201329 (2023).",
+  "doi": "10.1145/3628600",
+  "why": "Dump inconsistency; evidence uncertainty"
+ },
+ "C008": {
+  "ref": "Maniriho, P., Mahmood, A. N. & Chowdhury, M. J. M. MeMalDet: A memory analysis-based malware detection framework using deep autoencoders and stacked ensemble under temporal evaluations. Comput. Secur. 142, 103864 (2024).",
+  "doi": "10.1016/j.cose.2024.103864",
+  "why": "D2 dataset paper; temporal evaluation; Table 4 reported reference row (D2 detection)"
+ },
+ "C009": {
+  "ref": "Oh, D. B., Kim, D., Kim, D. & Kim, H. K. volGPT: Evaluation on triaging ransomware process in memory forensics with Large Language Model. Forensic Sci. Int. Digit. Investig. 49, 301756 (2024).",
+  "doi": "10.1016/j.fsidi.2024.301756",
+  "why": "Nearest peer-reviewed neighbour; Table 1; S6: Table 4 (reproduced and reported) (volGPT (Oh et al., 2024))"
+ },
+ "C010": {
+  "ref": "Rzepka, L., Ottmann, J., Freiling, F. & Baier, H. Causal Inconsistencies Are Normal in Windows Memory Dumps (Too). Digit. Threats Res. Pract. 5, 1\u201320 (2024).",
+  "doi": "10.1145/3680293",
+  "why": "Windows dump inconsistency"
+ },
+ "C011": {
+  "ref": "Madamidola, O. A., Ngobigha, F. O. & Ez-zizi, A. Detecting new obfuscated malware variants: A lightweight and interpretable machine learning approach. Intell. Syst. Appl. 25, 200472 (2025).",
+  "doi": "10.1016/j.iswa.2024.200472",
+  "why": "Benchmark saturation; Intro statistic; Table 1"
+ },
+ "C014": {
+  "ref": "Nagy, R. Detecting hidden kernel modules in memory snapshots. Forensic Sci. Int. Digit. Investig. 53, 301928 (2025).",
+  "doi": "10.1016/j.fsidi.2025.301928",
+  "why": "Hidden modules versus stock plugins"
+ },
+ "C016": {
+  "ref": "Farfoura, M. E., Alia, M. A. & Connie, T. HAGEN: Unveiling Obfuscated Memory Threats via Hierarchical Attention-Gated Explainable Networks. Electronics 15, 352 (2026).",
+  "doi": "10.3390/electronics15020352",
+  "why": "Benchmark saturation"
+ },
+ "C017": {
+  "ref": "Sanna, S. L., Maiorca, D. & Giacinto, G. An explainable memory forensics approach for malware analysis. In CEUR Workshop Proceedings Vol. 4329, 44\u201361 (2026). Preprint: arXiv:2602.19831.",
+  "doi": "10.48550/arxiv.2602.19831",
+  "why": "Closest competitor on memory evidence"
+ },
+ "C020": {
+  "ref": "Ring, M., Schl\u00f6r, D., Wunderlich, S., Landes, D. & Hotho, A. Malware detection on windows audit logs using LSTMs. Comput. Secur. 109, 102389 (2021).",
+  "doi": "10.1016/j.cose.2021.102389",
+  "why": "Windows audit-log detection"
+ },
+ "C023": {
+  "ref": "Smiliotopoulos, C. & Kambourakis, G. Machine Learning for Lateral Movement Detection using Sysmon Logs: An Empirical Comparison of Imbalanced and Resampled Data. Int. J. Inf. Secur. 25 (2026).",
+  "doi": "10.1007/s10207-025-01182-1",
+  "why": "Sysmon ML; imbalanced versus resampled data"
+ },
+ "C024": {
+  "ref": "Wang, S. et al. THREATRACE: Detecting and Tracing Host-Based Threats in Node Level Through Provenance Graph Learning. IEEE Trans. Inf. Forensics Secur. 17, 3972\u20133987 (2022).",
+  "doi": "10.1109/tifs.2022.3208815",
+  "why": "Node-level provenance tracing"
+ },
+ "C025": {
+  "ref": "Huang, Y.-T. et al. MITREtrieval: Retrieving MITRE Techniques From Unstructured Threat Reports by Fusion of Deep Learning and Ontology. IEEE Trans. Netw. Serv. Manag. 21, 4871\u20134887 (2024).",
+  "doi": "10.1109/tnsm.2024.3401200",
+  "why": "Technique-attribution error"
+ },
+ "C026": {
+  "ref": "Joyce, R. J., Amlani, D., Nicholas, C. & Raff, E. MOTIF: A Malware Reference Dataset with Ground Truth Family Labels. Comput. Secur. 124, 102921 (2023).",
+  "doi": "10.1016/j.cose.2022.102921",
+  "why": "D4 dataset paper; Table 4 reported reference row (D4 family classification)"
+ },
+ "C028": {
+  "ref": "Gibert, D., Totosis, N., Patsakis, C., Le, Q. & Zizzo, G. Assessing the impact of packing on static machine learning-based malware detection and classification systems. Comput. Secur. 156, 104495 (2025).",
+  "doi": "10.1016/j.cose.2025.104495",
+  "why": "Packing weakens static detectors"
+ },
+ "C029": {
+  "ref": "Oh, J., Lee, S. & Hwang, H. Forensic Detection of Timestamp Manipulation for Digital Forensic Investigation. IEEE Access 12, 72544\u201372565 (2024).",
+  "doi": "10.1109/access.2024.3395644",
+  "why": "Timestomp detection"
+ },
+ "C030": {
+  "ref": "Vanini, C., Hargreaves, C. J. & Breitinger, F. Evaluating Tamper Resistance of Digital Forensic Artifacts during Event Reconstruction. Digit. Threats Res. Pract. 6, 1\u201316 (2025).",
+  "doi": "10.1145/3765627",
+  "why": "Tamper resistance of timeline sources"
+ },
+ "C032": {
+  "ref": "Arp, D. et al. Pitfalls in Machine Learning for Computer Security. Commun. ACM 67, 104\u2013112 (2024).",
+  "doi": "10.1145/3643456",
+  "why": "Evaluation pitfalls"
+ },
+ "C034": {
+  "ref": "Sharma, B., Ghawaly, J., McCleary, K., Webb, A. M. & Baggili, I. ForensicLLM: A local large language model for digital forensics. Forensic Sci. Int. Digit. Investig. 52, 301872 (2025).",
+  "doi": "10.1016/j.fsidi.2025.301872",
+  "why": "Local model plus RAG; citation errors; S6: Table 4 (reported) (ForensicLLM (Sharma et al., 2025))"
+ },
+ "C035": {
+  "ref": "Wickramasekara, A., Breitinger, F. & Scanlon, M. Exploring the potential of large language models for improving digital forensic investigation efficiency. Forensic Sci. Int. Digit. Investig. 52, 301859 (2025).",
+  "doi": "10.1016/j.fsidi.2024.301859",
+  "why": "Review of LLMs in digital forensics"
+ },
+ "C036": {
+  "ref": "Studiawan, H., Breitinger, F. & Scanlon, M. Towards a standardized methodology and dataset for evaluating LLM-based digital forensic timeline analysis. Forensic Sci. Int. Digit. Investig. 54, 301982 (2025).",
+  "doi": "10.1016/j.fsidi.2025.301982",
+  "why": "Timeline evaluation by BLEU/ROUGE; S6: Supplementary only (Studiawan et al. (2025))"
+ },
+ "C037": {
+  "ref": "Michelet, G. & Breitinger, F. ChatGPT, Llama, can you write my report? An experiment on assisted digital forensics reports written using (local) large language models. Forensic Sci. Int. Digit. Investig. 48, 301683 (2024).",
+  "doi": "10.1016/j.fsidi.2023.301683",
+  "why": "Report drafting; hallucinated content; S6: Supplementary only (Michelet & Breitinger (2024))"
+ },
+ "C039": {
+  "ref": "Boffa, M. et al. LogPr\u00e9cis: Unleashing language models for automated malicious log analysis. Comput. Secur. 141, 103805 (2024).",
+  "doi": "10.1016/j.cose.2024.103805",
+  "why": "Tactic labelling of logs by a language model; S6: Supplementary only (LogPr\u00e9cis (Boffa et al., 2024))"
+ },
+ "C040": {
+  "ref": "Patsakis, C., Casino, F. & Lykousas, N. Assessing LLMs in malicious code deobfuscation of real-world malware campaigns. Expert Syst. Appl. 256, 124912 (2024).",
+  "doi": "10.1016/j.eswa.2024.124912",
+  "why": "LLM deobfuscation of malware scripts"
+ },
+ "C042": {
+  "ref": "Zhang, Y. et al. AttacKG+: Boosting attack graph construction with Large Language Models. Comput. Secur. 150, 104220 (2025).",
+  "doi": "10.1016/j.cose.2024.104220",
+  "why": "Attack graphs built by LLMs; S6: Supplementary only (AttacKG+ (Zhang et al., 2025))"
+ },
+ "C043": {
+  "ref": "Rani, N., Saha, B., Maurya, V. & Shukla, S. K. TTPXHunter: Actionable Threat Intelligence Extraction as TTPs from Finished Cyber Threat Reports. Digit. Threats Res. Pract. 5, 1\u201319 (2024).",
+  "doi": "10.1145/3696427",
+  "why": "TTP extraction"
+ },
+ "C045": {
+  "ref": "Xu, H. et al. Large Language Models for Cyber Security: A Systematic Literature Review. ACM Trans. Softw. Eng. Methodol. (2025).",
+  "doi": "10.1145/3769676",
+  "why": "Systematic review of LLMs for security"
+ },
+ "C048": {
+  "ref": "Zhao, G. et al. HunterAgent: neuro-symbolic attack trace reconstruction under anti-forensics. Preprint at https://arxiv.org/abs/2605.29269 (2026).",
+  "doi": "10.48550/arxiv.2605.29269",
+  "why": "Competitor on anti-forensic trace reconstruction"
+ },
+ "C055": {
+  "ref": "Ji, Z. et al. Survey of Hallucination in Natural Language Generation. ACM Comput. Surv. 55, 1\u201338 (2023).",
+  "doi": "10.1145/3571730",
+  "why": "Hallucination taxonomy"
+ },
+ "C056": {
+  "ref": "Huang, L. et al. A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions. ACM Trans. Inf. Syst. 43, 1\u201355 (2025).",
+  "doi": "10.1145/3703155",
+  "why": "LLM hallucination survey"
+ },
+ "C057": {
+  "ref": "Farquhar, S., Kossen, J., Kuhn, L. & Gal, Y. Detecting hallucinations in large language models using semantic entropy. Nature 630, 625\u2013630 (2024).",
+  "doi": "10.1038/s41586-024-07421-0",
+  "why": "Semantic entropy; sampling-based baseline; S6: Supplementary only (Semantic entropy (Farquhar et al., 2024))"
+ },
+ "C058": {
+  "ref": "Manakul, P., Liusie, A. & Gales, M. SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models. In Proc. 2023 Conf. Empirical Methods in Natural Language Processing 9004\u20139017 (ACL, 2023).",
+  "doi": "10.18653/v1/2023.emnlp-main.557",
+  "why": "Samples several responses and checks them for consistency, with no external database. Tested on GPT-3 WikiBio passages. Abstract reports \"considerably higher AUC-PR scores\" for sentence-level detectio"
+ },
+ "C060": {
+  "ref": "Huang, Y. & Huang, J. X. A Survey on Retrieval-Augmented Text Generation for Large Language Models. ACM Comput. Surv. 58, 1\u201338 (2026).",
+  "doi": "10.1145/3805774",
+  "why": "RAG survey; retrieval-only baseline"
+ },
+ "C062": {
+  "ref": "Rashkin, H. et al. Measuring Attribution in Natural Language Generation Models. Comput. Linguist. 49, 777\u2013840 (2023).",
+  "doi": "10.1162/coli_a_00486",
+  "why": "Definition of attribution (AIS)"
+ },
+ "C063": {
+  "ref": "Gao, T., Yen, H., Yu, J. & Chen, D. Enabling Large Language Models to Generate Text with Citations. In Proc. 2023 Conf. Empirical Methods in Natural Language Processing 6465\u20136488 (ACL, 2023).",
+  "doi": "10.18653/v1/2023.emnlp-main.398",
+  "why": "ALCE, a benchmark for generating text with citations. Scores fluency, correctness and citation quality; the metrics correlate strongly with human judgments. On ELI5, even the best models lack complete"
+ },
+ "C065": {
+  "ref": "Geng, S., Josifoski, M., Peyrard, M. & West, R. Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning. In Proc. EMNLP 2023, 10932\u201310952 (2023).",
+  "doi": "10.18653/v1/2023.emnlp-main.674",
+  "why": "Constrained decoding for citation slots"
+ },
+ "C066": {
+  "ref": "Min, S. et al. FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation. In Proc. 2023 Conf. Empirical Methods in Natural Language Processing 12076\u201312100 (ACL, 2023).",
+  "doi": "10.18653/v1/2023.emnlp-main.741",
+  "why": "Factual precision over atomic facts; S6: Metric definition (FActScore (Min et al., 2023))"
+ },
+ "C067": {
+  "ref": "Mohri, C. & Hashimoto, T. Language Models with Conformal Factuality Guarantees. In Proc. 41st Int. Conf. Machine Learning, PMLR 235, 36029\u201336047 (2024).",
+  "doi": "None (PMLR mohri24a)",
+  "why": "Conformal-factuality precedent; S6: Table 4 (reproduced) (Conformal factuality (Mohri & Hashimoto, 2024))"
+ },
+ "C068": {
+  "ref": "Laban, P., Schnabel, T., Bennett, P. N. & Hearst, M. A. SummaC: Re-Visiting NLI-based Models for Inconsistency Detection in Summarization. Trans. Assoc. Comput. Linguist. 10, 163\u2013177 (2022).",
+  "doi": "10.1162/tacl_a_00453",
+  "why": "NLI consistency checking"
+ },
+ "C069": {
+  "ref": "Tang, L., Laban, P. & Durrett, G. MiniCheck: Efficient Fact-Checking of LLMs on Grounding Documents. In Proc. 2024 Conf. Empirical Methods in Natural Language Processing 8818\u20138847 (ACL, 2024).",
+  "doi": "10.18653/v1/2024.emnlp-main.499",
+  "why": "Entailment validator; S6: Component (V3, labeller) (MiniCheck (Tang et al., 2024))"
+ },
+ "C070": {
+  "ref": "Guo, Z., Schlichtkrull, M. & Vlachos, A. A Survey on Automated Fact-Checking. Trans. Assoc. Comput. Linguist. 10, 178\u2013206 (2022).",
+  "doi": "10.1162/tacl_a_00454",
+  "why": "Claim\u2013evidence\u2013verdict pipeline"
+ },
+ "C071": {
+  "ref": "Fabbri, A. R. et al. SummEval: Re-evaluating Summarization Evaluation. Trans. Assoc. Comput. Linguist. 9, 391\u2013409 (2021).",
+  "doi": "10.1162/tacl_a_00373",
+  "why": "Limits of overlap metrics; secondary metrics"
+ },
+ "C073": {
+  "ref": "Walters, W. H. & Wilder, E. I. Fabrication and errors in the bibliographic citations generated by ChatGPT. Sci. Rep. 13, 14045 (2023).",
+  "doi": "10.1038/s41598-023-41032-5",
+  "why": "Fabricated citations"
+ },
+ "C077": {
+  "ref": "Magesh, V. et al. Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools. J. Empir. Leg. Stud. 22, 216\u2013242 (2025).",
+  "doi": "10.1111/jels.12413",
+  "why": "Retrieval-based tools still hallucinate"
+ },
+ "C079": {
+  "ref": "Angelopoulos, A. N. & Bates, S. Conformal Prediction: A Gentle Introduction. Found. Trends Mach. Learn. 16, 494\u2013591 (2023).",
+  "doi": "10.1561/2200000101",
+  "why": "Split-conformal calibration"
+ },
+ "C080": {
+  "ref": "Bates, S., Angelopoulos, A. N., Lei, L., Malik, J. & Jordan, M. I. Distribution-free, Risk-controlling Prediction Sets. J. ACM 68, 1\u201334 (2021).",
+  "doi": "10.1145/3478535",
+  "why": "Risk-controlling prediction sets"
+ },
+ "C081": {
+  "ref": "Barber, R. F., Cand\u00e8s, E. J., Ramdas, A. & Tibshirani, R. J. Conformal prediction beyond exchangeability. Ann. Stat. 51, 816\u2013845 (2023).",
+  "doi": "10.1214/23-aos2276",
+  "why": "Beyond exchangeability; drift caveat"
+ },
+ "C082": {
+  "ref": "Campos, M., Farinhas, A., Zerva, C., Figueiredo, M. A. T. & Martins, A. F. T. Conformal Prediction for Natural Language Processing: A Survey. Trans. Assoc. Comput. Linguist. 12, 1497\u20131516 (2024).",
+  "doi": "10.1162/tacl_a_00715",
+  "why": "Conformal prediction in NLP"
+ },
+ "C087": {
+  "ref": "Escudero Garc\u00eda, D. & DeCastro-Garc\u00eda, N. Conformal prediction for labelling and updating online models in the presence of concept drift in cybersecurity. J. Inf. Secur. Appl. 93, 104120 (2025).",
+  "doi": "10.1016/j.jisa.2025.104120",
+  "why": "Conformal benefit shrinks with drift"
+ },
+ "C090": {
+  "ref": "Sakshi, Malik, A. & Sharma, A. K. Blockchain-based digital chain of custody multimedia evidence preservation framework for internet-of-things. J. Inf. Secur. Appl. 77, 103579 (2023).",
+  "doi": "10.1016/j.jisa.2023.103579",
+  "why": "Blockchain chain of custody; contrast with the ledger"
+ },
+ "C092": {
+  "ref": "Wilson, T. J., Bergman, J., Jackson, A. & Popov, O. Preventing Machines From Lying: Why Interdisciplinary Collaboration is Essential for Understanding Artefactual or Artefactually Dependent Expert Evidence. J. Crim. Law 88, 105\u2013129 (2024).",
+  "doi": "10.1177/00220183231226087",
+  "why": "Expert evidence that depends on machines"
+ },
+ "C094": {
+  "ref": "Mudgal, A. & Devarhubli, G. Mobile phone forensics and criminal justice in India: evidentiary reliability, institutional readiness, and reform under the Bharatiya Sakshya Adhiniyam, 2023. Cogent Soc. Sci. 12, 2747471 (2026).",
+  "doi": "10.1080/23311886.2026.2747471",
+  "why": "Reliability of digital evidence under BSA 2023"
+ },
+ "C103": {
+  "ref": "Liu, Y., Jia, Y., Geng, R., Jia, J. & Gong, N. Z. Formalizing and Benchmarking Prompt Injection Attacks and Defenses. In Proceedings of the 33rd USENIX Security Symposium, 1831\u20131847 (2024).",
+  "doi": "no DOI (USENIX)",
+  "why": "Formal injection measurement; delimiters insufficient"
+ },
+ "C109": {
+  "ref": "Clusmann, J. et al. Prompt injection attacks on vision language models in oncology. Nat. Commun. 16, 1239 (2025).",
+  "doi": "10.1038/s41467-024-55631-x",
+  "why": "Injection hidden in processed data"
+ },
+ "C110": {
+  "ref": "Gulyamov, S. S. et al. Prompt Injection Attacks in Large Language Models and AI Agent Systems: A Comprehensive Review of Vulnerabilities, Attack Vectors, and Defense Mechanisms. Information 17, 54 (2026).",
+  "doi": "10.3390/info17010054",
+  "why": "Prompt-injection review"
+ },
+ "C112": {
+  "ref": "Das, B. C., Amini, M. H. & Wu, Y. Security and Privacy Challenges of Large Language Models: A Survey. ACM Comput. Surv. 57, 1\u201339 (2025).",
+  "doi": "10.1145/3712001",
+  "why": "LLM security and privacy survey"
+ },
+ "C113": {
+  "ref": "Varanda, A. et al. Log pseudonymization: Privacy maintenance in practice. J. Inf. Secur. Appl. 63, 103021 (2021).",
+  "doi": "10.1016/j.jisa.2021.103021",
+  "why": "Log pseudonymisation precedent"
+ },
+ "C124": {
+  "ref": "Lang, J.-H. & Schreck, T. Leveraging LLMs for Memory Forensics: A Comparative Analysis of Malware Detection. Digit. Threats Res. Pract. 6(4), 1\u201320 (2025).",
+  "doi": "10.1145/3748263",
+  "why": "Peer-reviewed LLM analysis of memory-forensic evidence with hosted models; nearest journal neighbour with C009; S6: Table 4 (reported) (Lang & Schreck (2025))"
+ },
+ "C128": {
+  "ref": "Aly, A., Mansour, E. & Youssef, A. OCR-APT: Reconstructing APT Stories from Audit Logs using Subgraph Anomaly Detection and LLMs. In Proc. 2025 ACM SIGSAC Conf. Computer and Communications Security (CCS '25) 261\u2013275 (2025).",
+  "doi": "10.1145/3719027.3765219",
+  "why": "Peer-reviewed LLM attack-story generation from audit logs (closest story generator; flagship CCS); S6: Supplementary only (OCR-APT (Aly et al., 2025))"
+ },
+ "A01": {
+  "ref": "ISO/IEC 27037:2012 Information technology \u2014 Security techniques \u2014 Guidelines for identification, collection, acquisition and preservation of digital evidence (ISO, 2012).",
+  "doi": "n/a (standard)",
+  "why": "Identification, acquisition and preservation steps the framework implements"
+ },
+ "A02": {
+  "ref": "ISO/IEC 27042:2015 Information technology \u2014 Security techniques \u2014 Guidelines for the analysis and interpretation of digital evidence (ISO, 2015).",
+  "doi": "n/a (standard)",
+  "why": "Analysis and interpretation requirements for derived findings"
+ },
+ "A03": {
+  "ref": "Nelson, A., Rekhi, S., Souppaya, M. & Scarfone, K. Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile. NIST Special Publication 800-61 Rev. 3 (NIST, 2025).",
+  "doi": "10.6028/NIST.SP.800-61r3",
+  "why": "Incident-response context for narration"
+ },
+ "A05": {
+  "ref": "MITRE ATT&CK Enterprise v20.1 (The MITRE Corporation, 2026).",
+  "doi": "n/a",
+  "why": "Technique IDs and the v20.1 crosswalk of revoked IDs"
+ },
+ "A06": {
+  "ref": "Splunk attack_data repository (D1), commit to be frozen at S4.",
+  "doi": "n/a",
+  "why": "Dataset actually used (D1)"
+ },
+ "A07": {
+  "ref": "OTRF Security-Datasets repository (D3).",
+  "doi": "n/a",
+  "why": "Dataset actually used (D3)"
+ },
+ "A08": {
+  "ref": "Zenodo archive of the released code, v1.0.0 (DOI minted at S10).",
+  "doi": "pending S10",
+  "why": "Software archive (R11)"
+ },
+ "B-MODEL": {
+  "ref": "Technical report of the open language model chosen at S2.",
+  "doi": "to be set at S2",
+  "why": "Model identity, licence, pre-training cut-off"
+ }
+}
