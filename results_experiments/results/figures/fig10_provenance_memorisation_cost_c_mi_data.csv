@@ -1,0 +1,4 @@
+score,auc,ci_low,ci_high,advantage
+Adapted-model loss,0.5416,0.4569,0.6263,0.1111
+Base-model loss,0.4612,0.3766,0.5459,0.0222
+Adapted − base loss,0.5723,0.4884,0.6563,0.1667

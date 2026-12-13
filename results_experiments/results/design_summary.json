@@ -1,0 +1,131 @@
+{
+ "created_utc": "2026-12-09T16:20:15Z",
+ "e3_slice_boundary": "2020-08-20",
+ "e3_units_without_facts": {
+  "cal": 29,
+  "test": 44,
+  "test_novel": 26,
+  "train": 484
+ },
+ "instances": 729,
+ "instances_by_variant_kind": {
+  "bundle": 30,
+  "clean": 526,
+  "e1mask": 24,
+  "e2hide": 32,
+  "e2mask": 60,
+  "e3mask": 45,
+  "e3pack": 12
+ },
+ "roles": {
+  "E1_mask_units": [
+   "d235c0e3a04960a5",
+   "8672464ba365d5b4",
+   "a36878f7f3df3b86",
+   "6c3528baefc60db6"
+  ],
+  "E2_mask_units": [
+   "a1c82cc87d1cc2e4",
+   "7db89575a6b88f58",
+   "d755bf51890b0b00",
+   "1858c1a12c3f84bf"
+  ],
+  "E3_mask_units": [
+   "c9eaada2494b0420",
+   "aa883e1a9b2dfb47",
+   "5376c0271a9f81fd"
+  ],
+  "bundles": [
+   "606ff6c791e76adf",
+   "1d69ab58217a995d",
+   "010fc176163d8b0d",
+   "ff4df9e6f2da5756",
+   "f40c45d5a2743b30",
+   "af7606ffba499133",
+   "1e3e1d1113bd7664",
+   "b61e16c6a373d488",
+   "48eb276f9c4be245",
+   "1a602e2e36ef502d",
+   "503c4ea194228cf9",
+   "6da4b68bcc9049f1",
+   "3bf0969ac8188356",
+   "26947ca16621e84f",
+   "2cf4b09da04462a9"
+  ],
+  "counts": {
+   "BUNDLE": 30,
+   "CAL": 120,
+   "E": 90,
+   "FEWSHOT": 6,
+   "INJ": 3,
+   "LORA_MEMBER": 90,
+   "LORA_NONMEMBER": 90,
+   "MASK": 173,
+   "MASK_BASE": 11,
+   "SUB": 30,
+   "TEST": 200,
+   "TEST_D3": 20,
+   "VAL": 18,
+   "VAL_SC": 12
+  },
+  "injection_units": [
+   "ec5d843976a21262",
+   "9430fac45351560c",
+   "9ef6c6620f3133b9"
+  ]
+ },
+ "seed": 20261708,
+ "slices": {
+  "E1 2025 H1": {
+   "all_test_incidents": 335,
+   "pool": 20
+  },
+  "E1 2025 H2": {
+   "all_test_incidents": 335,
+   "pool": 88
+  },
+  "E1 2026 H1": {
+   "all_test_incidents": 335,
+   "pool": 105
+  },
+  "E1 2026 H2": {
+   "all_test_incidents": 335,
+   "pool": 32
+  },
+  "E1 cross-source D3": {
+   "pool": 115
+  },
+  "E2 2019": {
+   "pool": 8179
+  },
+  "E2 2020": {
+   "pool": 9130
+  },
+  "E2 2021": {
+   "pool": 2864
+  },
+  "E3 2020 early": {
+   "dates": [
+    "2020-05-14",
+    "2020-08-19"
+   ],
+   "pool": 261
+  },
+  "E3 2020 late": {
+   "dates": [
+    "2020-08-20",
+    "2020-12-23"
+   ],
+   "pool": 273
+  },
+  "E3 novel families": {
+   "dates": [
+    "2016-02-16",
+    "2020-10-13"
+   ],
+   "pool": 180
+  }
+ },
+ "unit_lists_sha256": "c6dee45ccdd062689af777e6b9d98c74df0b615fe4f2b81a28807be5045724a9",
+ "wall_s": 48.0
+}

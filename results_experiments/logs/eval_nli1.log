@@ -1,0 +1,10 @@
+2026-12-11T22:43:20Z v3 in_0000.jsonl 2500 pairs 11.49 pairs/s
+2026-12-11T22:46:59Z v3 in_0001.jsonl 2500 pairs 11.95 pairs/s
+2026-12-11T22:50:37Z v3 in_0002.jsonl 2500 pairs 12.05 pairs/s
+2026-12-11T22:54:38Z v3 in_0003.jsonl 2121 pairs 9.17 pairs/s
+2026-12-11T23:02:08Z own in_0000.jsonl 2500 pairs 6.57 pairs/s
+2026-12-11T23:08:16Z own in_0001.jsonl 2500 pairs 7.05 pairs/s
+2026-12-11T23:14:09Z own in_0002.jsonl 2500 pairs 7.33 pairs/s
+2026-12-11T23:27:44Z own in_0003.jsonl 2121 pairs 2.65 pairs/s
+2026-12-11T23:48:17Z selfcheck in_0000.jsonl 2500 pairs 2.06 pairs/s
+2026-12-12T00:05:05Z selfcheck in_0001.jsonl 2230 pairs 2.24 pairs/s

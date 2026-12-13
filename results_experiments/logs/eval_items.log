@@ -1,0 +1,18 @@
+[stage] s5.validate_items: 4.341 s wall, peak RSS 0.393 GiB
+[stage] s5.validate_counterfeits: 0.103 s wall, peak RSS 0.393 GiB
+{
+ "narratives": 2658,
+ "claims": 15955,
+ "cited_claims": 12498,
+ "counterfeits": 283,
+ "selfcheck_pairs": 4730
+}
+[stage] s5.validate_items: 2.931 s wall, peak RSS 0.393 GiB
+[stage] s5.validate_counterfeits: 0.072 s wall, peak RSS 0.393 GiB
+{
+ "narratives": 2165,
+ "claims": 12795,
+ "cited_claims": 9338,
+ "counterfeits": 283,
+ "selfcheck_pairs": 4730
+}

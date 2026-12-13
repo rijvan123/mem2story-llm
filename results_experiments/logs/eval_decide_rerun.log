@@ -1,0 +1,35 @@
+[stage] s5.decide_claims: 3.86 s wall, peak RSS 0.394 GiB
+{
+ "utc": "2026-12-12T04:32:48Z",
+ "claims": 12795,
+ "narratives": 1595,
+ "counterfeits": 283,
+ "genuine_in_cf_narratives": 266,
+ "decisions_main_cited": {
+  "unsupported": 1764,
+  "withheld": 5775,
+  "validated": 1799
+ },
+ "claims_by_system": {
+  "P_q4": 262,
+  "P": 6098,
+  "R1_few": 793,
+  "R1_zero": 1072,
+  "R2_retrieval": 1003,
+  "P_inj": 490,
+  "P_rdepth": 752,
+  "R2_lora": 589,
+  "P_sweep": 609,
+  "R0_template": 1127
+ },
+ "tau_main": {
+  "E1": 0.04281210899353027,
+  "E2": 0.036340164029598276,
+  "E3": 0.023691892623901367
+ },
+ "cal_n": {
+  "E1": 40,
+  "E2": 40,
+  "E3": 40
+ }
+}

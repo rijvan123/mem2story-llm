@@ -1,0 +1,110 @@
+/tmp/s4work/code/harness/models.py:137: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  tot += float(loss) * len(idx)
+/tmp/s0work/venv/lib/python3.13/site-packages/shap/explainers/_tree.py:578: UserWarning: LightGBM binary classifier with TreeExplainer shap values output has changed to a list of ndarray
+  warnings.warn(
+[stage] s5.models_E2_seed1: 72.428 s wall, peak RSS 1.544 GiB
+/tmp/s4work/code/harness/models.py:183: RuntimeWarning: overflow encountered in exp
+  return 1 / (1 + np.exp(-np.asarray(logits, float) / T))
+[stage] s5.models_E2_seed2: 19.669 s wall, peak RSS 1.589 GiB
+[stage] s5.models_E2_seed3: 20.816 s wall, peak RSS 1.622 GiB
+/tmp/s4work/code/harness/models.py:183: RuntimeWarning: overflow encountered in exp
+  return 1 / (1 + np.exp(-np.asarray(logits, float) / T))
+[stage] s5.models_E2_seed4: 20.141 s wall, peak RSS 1.629 GiB
+/tmp/s4work/code/harness/models.py:183: RuntimeWarning: overflow encountered in exp
+  return 1 / (1 + np.exp(-np.asarray(logits, float) / T))
+[stage] s5.models_E2_seed5: 20.498 s wall, peak RSS 1.636 GiB
+/tmp/s4work/code/harness/models.py:183: RuntimeWarning: overflow encountered in exp
+  return 1 / (1 + np.exp(-np.asarray(logits, float) / T))
+/tmp/s0work/venv/lib/python3.13/site-packages/shap/explainers/_tree.py:578: UserWarning: LightGBM binary classifier with TreeExplainer shap values output has changed to a list of ndarray
+  warnings.warn(
+/tmp/s4work/code/harness/models.py:183: RuntimeWarning: overflow encountered in exp
+  return 1 / (1 + np.exp(-np.asarray(logits, float) / T))
+[stage] s5.models_E1_seed1: 6.518 s wall, peak RSS 1.636 GiB
+[stage] s5.models_E1_seed2: 1.427 s wall, peak RSS 1.636 GiB
+/tmp/s4work/code/harness/models.py:183: RuntimeWarning: overflow encountered in exp
+  return 1 / (1 + np.exp(-np.asarray(logits, float) / T))
+[stage] s5.models_E1_seed3: 1.335 s wall, peak RSS 1.636 GiB
+/tmp/s4work/code/harness/models.py:183: RuntimeWarning: overflow encountered in exp
+  return 1 / (1 + np.exp(-np.asarray(logits, float) / T))
+[stage] s5.models_E1_seed4: 1.376 s wall, peak RSS 1.636 GiB
+/tmp/s4work/code/harness/models.py:183: RuntimeWarning: overflow encountered in exp
+  return 1 / (1 + np.exp(-np.asarray(logits, float) / T))
+[stage] s5.models_E1_seed5: 1.433 s wall, peak RSS 1.636 GiB
+[stage] s5.models_E3_seed1: 549.852 s wall, peak RSS 1.636 GiB
+[stage] s5.models_E3_seed2: 179.013 s wall, peak RSS 1.752 GiB
+[stage] s5.models_E3_seed3: 184.296 s wall, peak RSS 1.752 GiB
+[stage] s5.models_E3_seed4: 157.816 s wall, peak RSS 1.756 GiB
+[stage] s5.models_E3_seed5: 132.943 s wall, peak RSS 1.758 GiB
+{
+ "started_utc": "2026-12-11T16:02:45Z",
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "E2_train_families": [
+  "180solutions",
+  "Ako",
+  "CWS",
+  "Conti",
+  "Emotet",
+  "Gator",
+  "Maze",
+  "Pysa",
+  "Reconyc",
+  "Refroso",
+  "Scar",
+  "Shade",
+  "TIBS",
+  "Transponder",
+  "Zeus"
+ ],
+ "E1_techniques": {
+  "T1018": 5,
+  "T1047": 5,
+  "T1053.005": 8,
+  "T1059": 6,
+  "T1059.001": 16,
+  "T1059.003": 5,
+  "T1098": 5,
+  "T1110.003": 15,
+  "T1112": 7,
+  "T1135": 5,
+  "T1485": 5,
+  "T1543.003": 6,
+  "T1685": 12
+ },
+ "E3_classes": 115,
+ "model_sha256": {
+  "E2_P_seed1": "7c410397f4e31e5371885cc5dd78eeeeada7a30faa0c369080bf4e8da0b0b255",
+  "E2_P_seed2": "87763fc5280870f14b907eb51ac754c37fc72148226232f95efe6da2dc04ba14",
+  "E2_P_seed3": "009681c8abcce138698a833e1221a25f77b46248568519d63d7a2960db71910a",
+  "E2_P_seed4": "5b6f2e3de920b75223211d903d1ec4f690988d34899f56e938e3a5a48fa3c22f",
+  "E2_P_seed5": "b691f5f02d3fde056d87d4e2f68683bc769da7e009a3fc2672c7142fdb2e0a0a",
+  "E1_P_seed1": "e68b2d9389bdfee4e9050ffd72e538a262d1cb6883b27f4b7715a7b7eed2f856",
+  "E1_P_seed2": "853dd794ace0f73ce372573ddd147054b2ad6f503bd2e4665859081c9c044b40",
+  "E1_P_seed3": "959551d4f4f523c9ad014c0e972f7576733868522a890b356db7e1036376e728",
+  "E1_P_seed4": "fd62520655e7b4a9c091d45581431d3a733f363751e1bfae1e1d8a90f627824a",
+  "E1_P_seed5": "118b9753273b8af6965986615c0a7358bfe25a6cf804f155a866ef2238675bb9",
+  "E3_P_seed1": "556b76adf91e33343836ff2f41e1d7a715eaf13aa6e2541ad7be389ba792e248",
+  "E3_P_seed2": "5ac15079b5116b3f9c9db4fe5798f30c55c564b5779466a9cdca13717810036c",
+  "E3_P_seed3": "c9820c4904e3e93382e5fc90357593628ff40b7c10aecf246e87dc5abe69c1f1",
+  "E3_P_seed4": "9d8cad4fc200b69d096384f29fcfe2bd6e0ab5adc59695e54da47d7104fd8743",
+  "E3_P_seed5": "9d7424012a2e3106596d53c39629ecc088c34d76d8305910324d3d5a4eb114ea"
+ },
+ "findings_written": {
+  "1": 729,
+  "2": 30,
+  "3": 30,
+  "4": 30,
+  "5": 30
+ },
+ "template_narratives": 711,
+ "finished_utc": "2026-12-11T16:26:17Z"
+}
+E1 {"1": {"P": {"test": {"micro_auc": 0.6371300386645655, "macro_auc": 0.6785572850283194, "per_technique": {"T1018": 0.9421921921921922, "T1047": 0.7048192771084337, "T1053.005": 0.7212121212121212, "T1059": 0.5075528700906344, "T1059.001": 0.7820381731424676, "T1059.003": 0.6003919860627178, "T1110.003": 1.0, "T1112": 0.5699041811846689, "T1135": 0.9850299401197604, "T1485": 0.2065868263473054, "T1543.003": 0.6792168674698795, "T1685": 0.44374298540965207}, "incidents": 335, "positives": 54}, "cross_source_D3": {"micro_auc": 0.48817180453907005, "macro_auc": 0.4472324488112225, "per_technique": {"T1047": 0.4662337662337662, "T1053.005": 0.6814159292035399, "T1059": 0.4043478260869565, "T1059.001": 0.4051724137931034, "T1110.003": 0.4051724137931034, "T1112": 0.4051724137931034, "T1135": 0.4051724137931034, "T1543.003": 0.4051724137931034}, "incidents": 117, "positives": 18}, "temperature": 1.2292786691335755, "params": 102925, "ece_cells_test": 0.012568016233466778, "novel_share_test": 0.0, "novel_share_D3": 0.0}, "R0_lgbm": {"test": {"micro_auc": 0.6311602814160359, "macro_auc": 0.5484862259510327, "per_technique": {"T1018": 0.5352852852852853, "T1047": 0.22891566265060237, "T1053.005": 0.7351515151515151, "T1059": 0.4093655589123868, "T1059.001": 0.8304362644853442, "T1059.003": 0.34364111498257843, "T1110.003": 1.0, "T1112": 0.17552264808362367, "T1135": 0.8802395209580838, "T1485": 0.20359281437125748, "T1543.003": 0.7113453815261044, "T1685": 0.5283389450056116}, "incidents": 335, "positives": 54}, "cross_source_D3": {"micro_auc": 0.6403119686552821, "macro_auc": 0.6576685553901591, "per_technique": {"T1047": 0.6922077922077923, "T1053.005": 0.6393805309734513, "T1059": 0.8521739130434782, "T1059.001": 0.5948275862068966, "T1110.003": 0.956896551724138, "T1112": 0.08620689655172409, "T1135": 0.9224137931034482, "T1543.003": 0.5172413793103448}, "incidents": 117, "positives": 18}}}}
+E2 {"1": {"P": {"detection": {"n": 34788, "pos": 20173, "auc": 0.9972662605988138, "ap": 0.997475163327409, "f1": 0.9907220056260179, "mcc": 0.9778347416236011, "tpr": 0.9951420215139047, "fpr": 0.019021553198768387, "ece": 0.092188936874285}, "detection_uncalibrated_ece": 0.008233683474085466, "temperature_detection": 4.529236041450316, "temperature_family": 0.8991361797108541, "temperature_category": 0.9902941947694412, "threshold_1pct_fpr_cal": 0.9630829577339919, "detection_at_1pct_cal_fpr": {"n": 34788, "pos": 20173, "auc": 0.9972662605988138, "ap": 0.997475163327409, "f1": 0.10136470588235294, "mcc": 0.15213747338007003, "tpr": 0.053388192138006246, "fpr": 0.0, "ece": 0.4513900874460317}, "train_s": 18.93, "params": 63763, "novel_share_test": 0.07729676900080487, "family": {"n": 20173, "classes_present": 14, "macro_f1": 0.057155820803593105, "accuracy": 0.056461607098597134, "ece": 0.3857662718958814}, "category": {"n": 20173, "classes_present": 3, "macro_f1": 0.23463585882500168, "accuracy": 0.2502850344519903, "ece": 0.5763563870769696}, "family_unseen_share_test_malware": 0.0}, "R0_lgbm": {"detection": {"n": 34788, "pos": 20173, "auc": 0.9987724655896866, "ap": 0.9972182520594465, "f1": 0.9678549153192918, "mcc": 0.9228956748714346, "tpr": 1.0, "fpr": 0.09168662333219295, "ece": 0.036203657129623305}, "family": {"n": 20173, "classes_present": 14, "macro_f1": 0.09602138950646026, "accuracy": 0.09587071828681902, "ece": 0.5724501190258992}, "train_s": 5.13}, "R0_xgb": {"detection": {"n": 34788, "pos": 20173, "auc": 0.9994333585135177, "ap": 0.9994469469546167, "f1": 0.9960991507011653, "mcc": 0.9907077371988396, "tpr": 1.0, "fpr": 0.010810810810810811, "ece": 0.003452607737103471}}, "base_rate_streams": {"pi=0.1|P@0.5": {"precision_mean": 0.853131212422744, "recall_mean": 0.9943657635467981, "reps": 20}, "pi=0.1|P@1%calFPR": {"precision_mean": 1.0, "recall_mean": 0.05304802955665024, "reps": 20}, "pi=0.1|R0@0.5": {"precision_mean": 0.5479082321187583, "recall_mean": 1.0, "reps": 20}, "pi=0.01|P@0.5": {"precision_mean": 0.3467261467435765, "recall_mean": 0.9969594594594593, "reps": 20}, "pi=0.01|P@1%calFPR": {"precision_mean": 1.0, "recall_mean": 0.05506756756756757, "reps": 20}, "pi=0.01|R0@0.5": {"precision_mean": 0.09946236559139783, "recall_mean": 1.0, "reps": 20}, "pi=0.001|P@0.5": {"precision_mean": 0.05086960587217728, "recall_mean": 0.9933333333333334, "reps": 20}, "pi=0.001|P@1%calFPR": {"precision_mean": 0.55, "recall_mean": 0.06, "reps": 20}, "pi=0.001|R0@0.5": {"precision_mean": 0.011070110701107009, "recall_mean": 1.0, "reps": 20}}}}
+E3 {"1": {"P": {"test": {"n": 248, "classes_present": 19, "macro_f1": 0.21005170685702737, "accuracy": 0.27419354838709675, "ece": 0.29614790456325174}, "temperature": 19.99990731670689, "params": 1268083, "open_set_auc": 0.5503661773104445, "novel_flag_share_novel": 0.0, "novel_flag_share_known": 0.0, "test_unseen_class_share": 0.5709342560553633}, "R0_lgbm": {"test": {"n": 248, "classes_present": 19, "macro_f1": 0.02745855464348946, "accuracy": 0.036290322580645164, "ece": 0.9620953933317378}, "open_set_auc_maxprob": 0.5236713474653139, "train_s": 77.1}}}

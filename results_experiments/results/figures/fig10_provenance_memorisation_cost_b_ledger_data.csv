@@ -1,0 +1,15 @@
+item,value
+"Append + sign
+per 1,000",15.37
+"Verify
+per 1,000",22.08
+bytes_per_report,2870.2
+per_report_ms_median,0.182
+append_generated_as_evidence_foreign_key,"{""detected_by_chain_and_signature_check"": 50, ""detected_with_tail_anchor_and_provenance_check"": 50, ""trials"": 50}"
+append_generated_as_evidence_unsigned,"{""detected_by_chain_and_signature_check"": 0, ""detected_with_tail_anchor_and_provenance_check"": 50, ""trials"": 50}"
+delete_and_rehash,"{""detected_by_chain_and_signature_check"": 50, ""detected_with_tail_anchor_and_provenance_check"": 50, ""trials"": 50}"
+edit_and_rehash,"{""detected_by_chain_and_signature_check"": 50, ""detected_with_tail_anchor_and_provenance_check"": 50, ""trials"": 50}"
+edit_field,"{""detected_by_chain_and_signature_check"": 50, ""detected_with_tail_anchor_and_provenance_check"": 50, ""trials"": 50}"
+reorder_and_rehash,"{""detected_by_chain_and_signature_check"": 50, ""detected_with_tail_anchor_and_provenance_check"": 50, ""trials"": 50}"
+replace_report_text,"{""detected_by_chain_and_signature_check"": 0, ""detected_with_tail_anchor_and_provenance_check"": 50, ""trials"": 50}"
+truncate_tail_batches,"{""detected_by_chain_and_signature_check"": 0, ""detected_with_tail_anchor_and_provenance_check"": 50, ""trials"": 50}"

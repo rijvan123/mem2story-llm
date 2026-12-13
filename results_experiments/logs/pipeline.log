@@ -1,0 +1,14 @@
+2026-12-11T16:29:48Z start gemma_q8
+2026-12-11T19:49:17Z end gemma_q8 rc=0
+2026-12-11T19:49:17Z start gemma_q4
+2026-12-11T19:54:48Z end gemma_q4 rc=0
+2026-12-11T19:54:48Z start qwen06
+2026-12-11T19:59:58Z end qwen06 rc=0
+2026-12-11T19:59:58Z start qwen17
+2026-12-11T20:10:10Z end qwen17 rc=0
+2026-12-11T20:10:10Z start smollm3
+2026-12-11T20:20:20Z end smollm3 rc=0
+2026-12-11T20:20:20Z start lora train
+2026-12-11T21:33:16Z end lora train rc=0
+2026-12-11T22:37:03Z end lora generate rc=0
+PIPELINE_DONE

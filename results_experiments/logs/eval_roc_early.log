@@ -1,0 +1,209 @@
+[stage] s5.roc_E1: 76.266 s wall, peak RSS 0.813 GiB
+[stage] s5.roc_E2_E3: 43.643 s wall, peak RSS 0.813 GiB
+{
+"E1": [
+{
+"family": "file_deletion",
+"technique": "T1070.004",
+"indicator_kept": false,
+"masked_incidents": 335,
+"recall_new_fact": 0.0,
+"auc_count_score": 0.4704,
+"auc_ci95": [
+0.4549,
+0.4859
+]
+},
+{
+"family": "log_clearing",
+"technique": "T1685.005",
+"indicator_kept": false,
+"masked_incidents": 200,
+"recall_new_fact": 0.0,
+"auc_count_score": 0.4752,
+"auc_ci95": [
+0.4471,
+0.5032
+]
+},
+{
+"family": "log_clearing",
+"technique": "T1685.005",
+"indicator_kept": true,
+"masked_incidents": 200,
+"recall_new_fact": 0.995,
+"auc_count_score": 0.9213,
+"auc_ci95": [
+0.8886,
+0.9539
+]
+},
+{
+"family": "logging_disabled_eventlog",
+"technique": "T1685.001",
+"indicator_kept": false,
+"masked_incidents": 126,
+"recall_new_fact": 0.0159,
+"auc_count_score": 0.496,
+"auc_ci95": [
+0.4617,
+0.5303
+]
+},
+{
+"family": "logging_disabled_eventlog",
+"technique": "T1685.001",
+"indicator_kept": true,
+"masked_incidents": 126,
+"recall_new_fact": 0.9365,
+"auc_count_score": 0.9092,
+"auc_ci95": [
+0.8656,
+0.9528
+]
+},
+{
+"family": "logging_disabled_pshistory",
+"technique": "T1690",
+"indicator_kept": false,
+"masked_incidents": 33,
+"recall_new_fact": 0.0,
+"auc_count_score": 0.4858,
+"auc_ci95": [
+0.4015,
+0.5701
+]
+},
+{
+"family": "logging_disabled_sysmon",
+"technique": "T1685",
+"indicator_kept": false,
+"masked_incidents": 232,
+"recall_new_fact": 0.0129,
+"auc_count_score": 0.4937,
+"auc_ci95": [
+0.469,
+0.5184
+]
+},
+{
+"family": "logging_disabled_sysmon",
+"technique": "T1685",
+"indicator_kept": true,
+"masked_incidents": 232,
+"recall_new_fact": 0.9698,
+"auc_count_score": 0.9362,
+"auc_ci95": [
+0.9078,
+0.9647
+]
+},
+{
+"family": "timestomp",
+"technique": "T1070.006",
+"indicator_kept": false,
+"masked_incidents": 73,
+"recall_new_fact": 0.0137,
+"auc_count_score": 0.5,
+"auc_ci95": [
+0.4303,
+0.5697
+]
+},
+{
+"family": "timestomp",
+"technique": "T1070.006",
+"indicator_kept": true,
+"masked_incidents": 73,
+"recall_new_fact": 0.8493,
+"auc_count_score": 0.8392,
+"auc_ci95": [
+0.7657,
+0.9127
+]
+}
+],
+"E2": [
+{
+"technique": "T1014",
+"mode": "tamper",
+"records": 500,
+"recall_any_flag": 0.0,
+"auc_count_score": 0.5,
+"auc_ci95": [
+0.5,
+0.5
+]
+},
+{
+"technique": "T1014",
+"mode": "drop",
+"records": 500,
+"recall_any_flag": 1.0,
+"auc_count_score": 1.0,
+"auc_ci95": [
+1.0,
+1.0
+]
+},
+{
+"technique": "T1055",
+"mode": "tamper",
+"records": 500,
+"recall_any_flag": 0.0,
+"auc_count_score": 0.5,
+"auc_ci95": [
+0.5,
+0.5
+]
+},
+{
+"technique": "T1055",
+"mode": "drop",
+"records": 500,
+"recall_any_flag": 1.0,
+"auc_count_score": 1.0,
+"auc_ci95": [
+1.0,
+1.0
+]
+},
+{
+"technique": "T1055.012",
+"mode": "tamper",
+"records": 500,
+"recall_any_flag": 0.0,
+"auc_count_score": 0.5,
+"auc_ci95": [
+0.5,
+0.5
+]
+},
+{
+"technique": "T1055.012",
+"mode": "drop",
+"records": 500,
+"recall_any_flag": 1.0,
+"auc_count_score": 1.0,
+"auc_ci95": [
+1.0,
+1.0
+]
+},
+{
+"technique": "T1564",
+"mode": "tamper",
+"records": 500,
+"recall_any_flag": 0.0,
+"auc_count_score": 0.5,
+"auc_ci95": [
+0.5,
+0.5
+]
+},
+{
+"technique": "T1564",
+"mode": "drop",
+"records": 500,
+"recall_any_flag": 1.0,
+"auc_count_score"

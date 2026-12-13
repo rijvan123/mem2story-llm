@@ -1,0 +1,5 @@
+model,set,verbatim,sentences,share,median_lcs_chars,ci_low,ci_high
+Adapted,member,367,560,0.6553571428571429,429.0,0.5674161751581887,0.7402686051150215
+Adapted,non-member,349,573,0.6090750436300174,425.0,0.5196790151863783,0.701470238095238
+Base,member,0,560,0.0,16.0,0.0,0.0
+Base,non-member,0,573,0.0,14.0,0.0,0.0

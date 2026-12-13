@@ -1,0 +1,24 @@
+/tmp/s4work/code/harness/s5_stats.py:96: RuntimeWarning: Mean of empty slice
+  fq = np.array([(test_r <= x).mean() for x in xs])
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/tmp/s4work/code/harness/s5_stats.py:96: RuntimeWarning: Mean of empty slice
+  fq = np.array([(test_r <= x).mean() for x in xs])
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/tmp/s4work/code/harness/s5_stats.py:96: RuntimeWarning: Mean of empty slice
+  fq = np.array([(test_r <= x).mean() for x in xs])
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/tmp/s4work/code/harness/s5_stats.py:483: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  ce = cl[(cl.system == "P") & (cl.group == "gemma_q8") & (cl.seed == 1) & (cl.variant == "clean") & cl.roles.str.contains(r"(^|\+)E(\+|$)")]
+{
+ "P1": false,
+ "P2": true,
+ "P3": true,
+ "P4": false,
+ "P5a": true,
+ "P5b": false,
+ "P6": true
+}
+errors None

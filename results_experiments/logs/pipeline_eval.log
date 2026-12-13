@@ -1,0 +1,60 @@
+2026-12-11T22:37:09Z start items
+2026-12-11T22:37:16Z end items rc=0
+2026-12-11T22:37:16Z start nli1
+2026-12-11T22:39:01Z restarted: template narratives limited to E, SUB, TEST and VAL units
+2026-12-11T22:39:01Z start items
+2026-12-11T22:39:06Z end items rc=0
+2026-12-11T22:39:06Z start nli1
+2026-12-12T00:05:05Z end nli1 rc=0
+2026-12-12T00:05:05Z start items2
+2026-12-12T00:05:08Z end items2 rc=0
+2026-12-12T00:05:08Z start nli2
+2026-12-12T00:38:27Z resume pipeline (pid 509)
+2026-12-12T00:38:27Z start nli2
+2026-12-12T01:57:38Z machine restart at 01:57:21 UTC; nli2 chunk all/in_0008 lost, 8 of 20 chunks kept
+2026-12-12T01:57:38Z resume pipeline (pid 465)
+2026-12-12T01:57:38Z start nli2
+2026-12-12T04:05:43Z end nli2 rc=0
+2026-12-12T04:05:43Z start decide
+2026-12-12T04:05:51Z end decide rc=0
+2026-12-12T04:05:51Z start leak
+2026-12-12T04:06:22Z end leak rc=0
+2026-12-12T04:06:22Z start roc
+2026-12-12T04:06:22Z end roc rc=0
+2026-12-12T04:06:22Z start ledger
+2026-12-12T04:07:13Z end ledger rc=0
+2026-12-12T04:07:13Z start stats
+2026-12-12T04:07:47Z end stats rc=0
+2026-12-12T04:07:47Z start plots
+2026-12-12T04:07:53Z end plots rc=0
+2026-12-12T04:07:53Z start tables
+2026-12-12T04:07:54Z end tables rc=0
+MAIN_DONE
+2026-12-12T04:07:54Z start cpu
+2026-12-12T04:31:21Z end cpu rc=0
+2026-12-12T04:31:21Z start plots2
+2026-12-12T04:31:27Z end plots2 rc=0
+EVAL_DONE
+2026-12-12T04:31:27Z start xplat_narrate
+2026-12-12T04:32:10Z end xplat_narrate rc=0
+2026-12-12T04:32:10Z start xplat_items
+2026-12-12T04:32:11Z end xplat_items rc=0
+2026-12-12T04:32:11Z start xplat_nli
+2026-12-12T04:32:43Z re-run after checks (Section 6, items 19-21): decide, stats, plots, tables
+2026-12-12T04:32:43Z start decide (re-run)
+2026-12-12T04:32:48Z end decide (re-run) rc=0
+2026-12-12T04:32:48Z start stats (re-run)
+2026-12-12T04:33:25Z end stats (re-run) rc=0
+2026-12-12T04:33:25Z start plots (re-run)
+2026-12-12T04:33:30Z end plots (re-run) rc=0
+2026-12-12T04:33:30Z start tables (re-run)
+2026-12-12T04:33:32Z end tables (re-run) rc=0
+2026-12-12T04:33:32Z re-run after checks done
+2026-12-12T04:33:40Z end xplat_nli rc=0
+2026-12-12T04:33:40Z start xplat_decide
+2026-12-12T04:33:42Z end xplat_decide rc=1
+2026-12-12T04:33:42Z STOPPED at xplat_decide
+2026-12-12T04:34:11Z resume pipeline (pid 2284)
+2026-12-12T04:34:11Z start xplat_decide
+2026-12-12T04:34:12Z end xplat_decide rc=0
+XPLAT_DONE

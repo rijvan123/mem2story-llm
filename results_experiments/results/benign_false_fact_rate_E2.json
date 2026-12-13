@@ -1,0 +1,295 @@
+{
+ "by_type": {
+  "continuous": {
+   "features": 30,
+   "max": 0.3577,
+   "mean": 0.1394,
+   "median": 0.1419
+  },
+  "discrete": {
+   "features": 25,
+   "max": 0.6512,
+   "mean": 0.0996,
+   "median": 0.0048
+  }
+ },
+ "per_feature": {
+  "callbacks.nanonymous": {
+   "benign_fact_rate": 0.0,
+   "distinct_training_values": 1,
+   "type": "discrete"
+  },
+  "callbacks.ncallbacks": {
+   "benign_fact_rate": 0.0,
+   "distinct_training_values": 2,
+   "type": "discrete"
+  },
+  "callbacks.ngeneric": {
+   "benign_fact_rate": 0.0,
+   "distinct_training_values": 1,
+   "type": "discrete"
+  },
+  "dlllist.avg_dlls_per_proc": {
+   "benign_fact_rate": 0.1284,
+   "distinct_training_values": 4279,
+   "type": "continuous"
+  },
+  "dlllist.ndlls": {
+   "benign_fact_rate": 0.1594,
+   "distinct_training_values": 487,
+   "type": "continuous"
+  },
+  "handles.avg_handles_per_proc": {
+   "benign_fact_rate": 0.1468,
+   "distinct_training_values": 11227,
+   "type": "continuous"
+  },
+  "handles.ndesktop": {
+   "benign_fact_rate": 0.6512,
+   "distinct_training_values": 8,
+   "type": "discrete"
+  },
+  "handles.ndirectory": {
+   "benign_fact_rate": 0.619,
+   "distinct_training_values": 17,
+   "type": "discrete"
+  },
+  "handles.nevent": {
+   "benign_fact_rate": 0.1418,
+   "distinct_training_values": 1174,
+   "type": "continuous"
+  },
+  "handles.nfile": {
+   "benign_fact_rate": 0.1556,
+   "distinct_training_values": 357,
+   "type": "continuous"
+  },
+  "handles.nhandles": {
+   "benign_fact_rate": 0.147,
+   "distinct_training_values": 2295,
+   "type": "continuous"
+  },
+  "handles.nkey": {
+   "benign_fact_rate": 0.2629,
+   "distinct_training_values": 265,
+   "type": "continuous"
+  },
+  "handles.nmutant": {
+   "benign_fact_rate": 0.3577,
+   "distinct_training_values": 156,
+   "type": "continuous"
+  },
+  "handles.nport": {
+   "benign_fact_rate": 0.0,
+   "distinct_training_values": 1,
+   "type": "discrete"
+  },
+  "handles.nsection": {
+   "benign_fact_rate": 0.1962,
+   "distinct_training_values": 232,
+   "type": "continuous"
+  },
+  "handles.nsemaphore": {
+   "benign_fact_rate": 0.1858,
+   "distinct_training_values": 156,
+   "type": "continuous"
+  },
+  "handles.nthread": {
+   "benign_fact_rate": 0.142,
+   "distinct_training_values": 437,
+   "type": "continuous"
+  },
+  "handles.ntimer": {
+   "benign_fact_rate": 0.1327,
+   "distinct_training_values": 30,
+   "type": "continuous"
+  },
+  "ldrmodules.not_in_init": {
+   "benign_fact_rate": 0.2623,
+   "distinct_training_values": 76,
+   "type": "continuous"
+  },
+  "ldrmodules.not_in_init_avg": {
+   "benign_fact_rate": 0.0516,
+   "distinct_training_values": 4565,
+   "type": "continuous"
+  },
+  "ldrmodules.not_in_load": {
+   "benign_fact_rate": 0.2047,
+   "distinct_training_values": 69,
+   "type": "continuous"
+  },
+  "ldrmodules.not_in_load_avg": {
+   "benign_fact_rate": 0.0619,
+   "distinct_training_values": 4572,
+   "type": "continuous"
+  },
+  "ldrmodules.not_in_mem": {
+   "benign_fact_rate": 0.2047,
+   "distinct_training_values": 69,
+   "type": "continuous"
+  },
+  "ldrmodules.not_in_mem_avg": {
+   "benign_fact_rate": 0.0619,
+   "distinct_training_values": 4572,
+   "type": "continuous"
+  },
+  "malfind.commitCharge": {
+   "benign_fact_rate": 0.168,
+   "distinct_training_values": 44,
+   "type": "continuous"
+  },
+  "malfind.ninjections": {
+   "benign_fact_rate": 0.1347,
+   "distinct_training_values": 10,
+   "type": "discrete"
+  },
+  "malfind.protection": {
+   "benign_fact_rate": 0.1462,
+   "distinct_training_values": 46,
+   "type": "continuous"
+  },
+  "malfind.uniqueInjections": {
+   "benign_fact_rate": 0.1321,
+   "distinct_training_values": 1544,
+   "type": "continuous"
+  },
+  "modules.nmodules": {
+   "benign_fact_rate": 0.0048,
+   "distinct_training_values": 1,
+   "type": "discrete"
+  },
+  "pslist.avg_handlers": {
+   "benign_fact_rate": 0.121,
+   "distinct_training_values": 11219,
+   "type": "continuous"
+  },
+  "pslist.avg_threads": {
+   "benign_fact_rate": 0.1503,
+   "distinct_training_values": 10203,
+   "type": "continuous"
+  },
+  "pslist.nppid": {
+   "benign_fact_rate": 0.1736,
+   "distinct_training_values": 6,
+   "type": "discrete"
+  },
+  "pslist.nproc": {
+   "benign_fact_rate": 0.6486,
+   "distinct_training_values": 4,
+   "type": "discrete"
+  },
+  "pslist.nprocs64bit": {
+   "benign_fact_rate": 0.0,
+   "distinct_training_values": 1,
+   "type": "discrete"
+  },
+  "psxview.not_in_csrss_handles": {
+   "benign_fact_rate": 0.0255,
+   "distinct_training_values": 18,
+   "type": "discrete"
+  },
+  "psxview.not_in_csrss_handles_false_avg": {
+   "benign_fact_rate": 0.1065,
+   "distinct_training_values": 3803,
+   "type": "continuous"
+  },
+  "psxview.not_in_deskthrd": {
+   "benign_fact_rate": 0.0779,
+   "distinct_training_values": 19,
+   "type": "discrete"
+  },
+  "psxview.not_in_deskthrd_false_avg": {
+   "benign_fact_rate": 0.1385,
+   "distinct_training_values": 3921,
+   "type": "continuous"
+  },
+  "psxview.not_in_eprocess_pool": {
+   "benign_fact_rate": 0.0001,
+   "distinct_training_values": 2,
+   "type": "discrete"
+  },
+  "psxview.not_in_eprocess_pool_false_avg": {
+   "benign_fact_rate": 0.0053,
+   "distinct_training_values": 75,
+   "type": "continuous"
+  },
+  "psxview.not_in_ethread_pool": {
+   "benign_fact_rate": 0.0255,
+   "distinct_training_values": 18,
+   "type": "discrete"
+  },
+  "psxview.not_in_ethread_pool_false_avg": {
+   "benign_fact_rate": 0.0378,
+   "distinct_training_values": 3254,
+   "type": "continuous"
+  },
+  "psxview.not_in_pslist": {
+   "benign_fact_rate": 0.0245,
+   "distinct_training_values": 19,
+   "type": "discrete"
+  },
+  "psxview.not_in_pslist_false_avg": {
+   "benign_fact_rate": 0.0342,
+   "distinct_training_values": 2905,
+   "type": "continuous"
+  },
+  "psxview.not_in_pspcid_list": {
+   "benign_fact_rate": 0.0245,
+   "distinct_training_values": 19,
+   "type": "discrete"
+  },
+  "psxview.not_in_pspcid_list_false_avg": {
+   "benign_fact_rate": 0.0342,
+   "distinct_training_values": 2905,
+   "type": "continuous"
+  },
+  "psxview.not_in_session": {
+   "benign_fact_rate": 0.0245,
+   "distinct_training_values": 19,
+   "type": "discrete"
+  },
+  "psxview.not_in_session_false_avg": {
+   "benign_fact_rate": 0.1041,
+   "distinct_training_values": 3833,
+   "type": "continuous"
+  },
+  "svcscan.fs_drivers": {
+   "benign_fact_rate": 0.0,
+   "distinct_training_values": 1,
+   "type": "discrete"
+  },
+  "svcscan.interactive_process_services": {
+   "benign_fact_rate": 0.0,
+   "distinct_training_values": 1,
+   "type": "discrete"
+  },
+  "svcscan.kernel_drivers": {
+   "benign_fact_rate": 0.0029,
+   "distinct_training_values": 1,
+   "type": "discrete"
+  },
+  "svcscan.nactive": {
+   "benign_fact_rate": 0.0463,
+   "distinct_training_values": 8,
+   "type": "discrete"
+  },
+  "svcscan.nservices": {
+   "benign_fact_rate": 0.0023,
+   "distinct_training_values": 2,
+   "type": "discrete"
+  },
+  "svcscan.process_services": {
+   "benign_fact_rate": 0.0,
+   "distinct_training_values": 2,
+   "type": "discrete"
+  },
+  "svcscan.shared_process_services": {
+   "benign_fact_rate": 0.0029,
+   "distinct_training_values": 1,
+   "type": "discrete"
+  }
+ },
+ "records": 14615,
+ "rule": "q < 0.05 or q > 0.95 against training benign quantiles"
+}

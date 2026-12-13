@@ -1,0 +1,4 @@
+2026-12-11T20:10:10Z smollm3 pending 30 done 0
+2026-12-11T20:11:10Z server ready 58.7 s
+2026-12-11T20:18:17Z smollm3 done 20 of 30
+2026-12-11T20:20:20Z smollm3 finished batch {'done': 30, 'errors': 0} wall_s 549.7

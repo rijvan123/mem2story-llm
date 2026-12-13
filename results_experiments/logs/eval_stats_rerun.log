@@ -1,0 +1,12 @@
+/tmp/s4work/code/harness/s5_stats.py:487: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  ce = cl[(cl.system == "P") & (cl.group == "gemma_q8") & (cl.seed == 1) & (cl.variant == "clean") & cl.roles.str.contains(r"(^|\+)E(\+|$)")]
+{
+ "P1": true,
+ "P2": true,
+ "P3": true,
+ "P4": false,
+ "P5a": true,
+ "P5b": false,
+ "P6": true
+}
+errors None

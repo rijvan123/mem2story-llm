@@ -1,0 +1,3 @@
+2026-12-12T04:32:25Z v3 {'model_dir': 'MiniCheck-RoBERTa-Large', 'items': 48, 'pairs': 48, 'load_s': 5.75, 'infer_s': 4.27, 'pairs_per_s': 11.25, 'state_dict': {'missing': [], 'unexpected': []}}
+2026-12-12T04:32:41Z own {'model_dir': 'MiniCheck-DeBERTa-v3-Large', 'items': 48, 'pairs': 48, 'load_s': 7.15, 'infer_s': 6.28, 'pairs_per_s': 7.64, 'state_dict': {'missing': [], 'unexpected': []}}
+2026-12-12T04:33:40Z all {'model_dir': 'MiniCheck-DeBERTa-v3-Large', 'items': 48, 'pairs': 48, 'load_s': 8.2, 'infer_s': 47.88, 'pairs_per_s': 1.0, 'state_dict': {'missing': [], 'unexpected': []}}

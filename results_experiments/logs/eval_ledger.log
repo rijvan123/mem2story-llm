@@ -1,0 +1,59 @@
+[stage] s5.ledger_build: 0.266 s wall, peak RSS 0.223 GiB
+{
+ "utc": "2026-12-12T04:07:12Z",
+ "reports": 543,
+ "entries": 3258,
+ "batches": 543,
+ "verify_ok": true,
+ "per_report_ms_median": 0.182,
+ "per_report_ms_p95": 0.2465,
+ "append_and_sign_ms_per_1000_entries": 15.37,
+ "verify_ms_per_1000_entries": 22.08,
+ "verify_all_s": 0.0778,
+ "export_bytes": 1558515,
+ "bytes_per_entry": 478.4,
+ "bytes_per_report": 2870.2,
+ "tamper": {
+  "edit_field": {
+   "trials": 50,
+   "detected_by_chain_and_signature_check": 50,
+   "detected_with_tail_anchor_and_provenance_check": 50
+  },
+  "edit_and_rehash": {
+   "trials": 50,
+   "detected_by_chain_and_signature_check": 50,
+   "detected_with_tail_anchor_and_provenance_check": 50
+  },
+  "delete_and_rehash": {
+   "trials": 50,
+   "detected_by_chain_and_signature_check": 50,
+   "detected_with_tail_anchor_and_provenance_check": 50
+  },
+  "reorder_and_rehash": {
+   "trials": 50,
+   "detected_by_chain_and_signature_check": 50,
+   "detected_with_tail_anchor_and_provenance_check": 50
+  },
+  "truncate_tail_batches": {
+   "trials": 50,
+   "detected_by_chain_and_signature_check": 0,
+   "detected_with_tail_anchor_and_provenance_check": 50
+  },
+  "append_generated_as_evidence_unsigned": {
+   "trials": 50,
+   "detected_by_chain_and_signature_check": 0,
+   "detected_with_tail_anchor_and_provenance_check": 50
+  },
+  "append_generated_as_evidence_foreign_key": {
+   "trials": 50,
+   "detected_by_chain_and_signature_check": 50,
+   "detected_with_tail_anchor_and_provenance_check": 50
+  },
+  "replace_report_text": {
+   "trials": 50,
+   "detected_by_chain_and_signature_check": 0,
+   "detected_with_tail_anchor_and_provenance_check": 50
+  }
+ },
+ "note": "the chain-and-signature check alone accepts unsigned entries after the last batch and whole-batch truncation; the strict check adds an anchor of the last signed batch (count and root kept with the reports), refuses unsigned tails, refuses an acquisition whose digest equals a generated narrative, and compares shipped report text with the ledgered digest"
+}

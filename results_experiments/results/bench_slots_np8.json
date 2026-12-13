@@ -1,0 +1,54 @@
+{
+ "finished_utc": "2026-12-09T16:10:22Z",
+ "np1": {
+  "decode_tok_s_mean": 11.33,
+  "gen_tokens": 2352,
+  "per_request_wall_s": [
+   26.715,
+   27.148,
+   28.99,
+   25.919,
+   28.706,
+   30.478,
+   27.541,
+   32.232
+  ],
+  "wall_s": 227.73
+ },
+ "np8": {
+  "decode_tok_s_mean": 4.26,
+  "gen_tokens": 2153,
+  "identical_to_np1": [
+   false,
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false
+  ],
+  "per_request_wall_s": [
+   62.183,
+   86.402,
+   88.378,
+   88.787,
+   59.634,
+   87.244,
+   88.983,
+   60.458
+  ],
+  "wall_s": 88.99
+ },
+ "started_utc": "2026-12-09T16:05:00Z",
+ "units": [
+  "050146ca219b2a0e",
+  "9ab3a16524c74719",
+  "a44c539355fc5b2f",
+  "b411a90bee2d909b",
+  "22971ef7e18acee2",
+  "743bfd61c82d457c",
+  "c747d50620646f86",
+  "e5a268e9d61340b3"
+ ]
+}

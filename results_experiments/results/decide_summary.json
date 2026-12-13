@@ -1,0 +1,34 @@
+{
+ "cal_n": {
+  "E1": 40,
+  "E2": 40,
+  "E3": 40
+ },
+ "claims": 12795,
+ "claims_by_system": {
+  "P": 6098,
+  "P_inj": 490,
+  "P_q4": 262,
+  "P_rdepth": 752,
+  "P_sweep": 609,
+  "R0_template": 1127,
+  "R1_few": 793,
+  "R1_zero": 1072,
+  "R2_lora": 589,
+  "R2_retrieval": 1003
+ },
+ "counterfeits": 283,
+ "decisions_main_cited": {
+  "unsupported": 1764,
+  "validated": 1799,
+  "withheld": 5775
+ },
+ "genuine_in_cf_narratives": 266,
+ "narratives": 1595,
+ "tau_main": {
+  "E1": 0.04281210899353027,
+  "E2": 0.036340164029598276,
+  "E3": 0.023691892623901367
+ },
+ "utc": "2026-12-12T04:32:48Z"
+}

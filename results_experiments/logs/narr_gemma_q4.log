@@ -1,0 +1,4 @@
+2026-12-11T19:49:17Z gemma_q4 pending 30 done 0
+2026-12-11T19:50:37Z server ready 78.8 s
+2026-12-11T19:53:50Z gemma_q4 done 20 of 30
+2026-12-11T19:54:48Z gemma_q4 finished batch {'done': 30, 'errors': 0} wall_s 251.1

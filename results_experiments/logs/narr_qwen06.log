@@ -1,0 +1,4 @@
+2026-12-11T19:54:49Z qwen06 pending 30 done 0
+2026-12-11T19:55:11Z server ready 21.1 s
+2026-12-11T19:59:06Z qwen06 done 20 of 30
+2026-12-11T19:59:58Z qwen06 finished batch {'done': 30, 'errors': 0} wall_s 287.0

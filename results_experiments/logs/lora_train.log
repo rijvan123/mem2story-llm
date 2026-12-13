@@ -1,0 +1,76 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:24<2:05:17, 24.25s/it]Loading weights:  33%|███▎      | 102/311 [00:24<00:35,  5.95it/s]Loading weights:  58%|█████▊    | 181/311 [00:29<00:14,  8.93it/s]Loading weights:  69%|██████▉   | 215/311 [00:33<00:11,  8.49it/s]Loading weights:  75%|███████▌  | 234/311 [00:36<00:09,  8.51it/s]Loading weights:  79%|███████▉  | 246/311 [00:37<00:07,  8.48it/s]Loading weights:  82%|████████▏ | 254/311 [00:39<00:07,  7.87it/s]Loading weights:  84%|████████▎ | 260/311 [00:40<00:06,  7.52it/s]Loading weights:  85%|████████▌ | 265/311 [00:40<00:05,  7.83it/s]Loading weights:  86%|████████▌ | 268/311 [00:40<00:05,  8.36it/s]Loading weights:  87%|████████▋ | 271/311 [00:41<00:05,  7.83it/s]Loading weights:  88%|████████▊ | 274/311 [00:42<00:05,  6.98it/s]Loading weights:  90%|████████▉ | 279/311 [00:42<00:03,  8.06it/s]Loading weights:  90%|█████████ | 281/311 [00:42<00:04,  7.04it/s]Loading weights:  92%|█████████▏| 285/311 [00:43<00:03,  7.05it/s]Loading weights:  92%|█████████▏| 287/311 [00:43<00:03,  7.56it/s]Loading weights:  93%|█████████▎| 289/311 [00:44<00:03,  6.36it/s]Loading weights:  93%|█████████▎| 290/311 [00:44<00:03,  5.61it/s]Loading weights:  95%|█████████▌| 296/311 [00:44<00:01,  9.69it/s]Loading weights:  96%|█████████▌| 298/311 [00:45<00:02,  6.09it/s]Loading weights:  97%|█████████▋| 301/311 [00:46<00:01,  6.01it/s]Loading weights:  99%|█████████▊| 307/311 [00:46<00:00,  9.36it/s]Loading weights: 100%|██████████| 311/311 [00:46<00:00,  6.72it/s]
+[stage] s5.lora_base_losses: 674.315 s wall, peak RSS 5.067 GiB
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<01:04,  4.78it/s]Loading weights:  67%|██████▋   | 208/311 [00:00<00:00, 798.76it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 746.53it/s]
+/tmp/s0work/venv/lib/python3.13/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+/tmp/s4work/code/harness/s5_lora.py:141: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  log.append({"epoch": ep + 1, "example": n_, "tokens": len(ids), "loss": round(float(loss) * 2, 4),
+[stage] s5.lora_train: 3075.311 s wall, peak RSS 5.799 GiB
+[stage] s5.lora_adapted_losses: 595.714 s wall, peak RSS 5.799 GiB
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.74it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.73it/s]
+[stage] s5.lora_merge_export: 13.761 s wall, peak RSS 5.799 GiB
+{
+ "started_utc": "2026-12-11T20:20:35Z",
+ "members": 90,
+ "non_members": 90,
+ "settings": {
+  "r": 8,
+  "alpha": 16,
+  "dropout": 0.05,
+  "targets": [
+   "q_proj",
+   "k_proj",
+   "v_proj",
+   "o_proj"
+  ],
+  "epochs": 2,
+  "lr": 0.0002
+ },
+ "batch": "1 with gradient accumulation 2",
+ "max_len": 1536,
+ "train": {
+  "wall_s": 3074.5,
+  "optimizer_steps": 90,
+  "examples_seen": 180,
+  "seconds_per_example_mean": 17.08,
+  "loss_first_epoch_mean": 0.5557,
+  "loss_last_epoch_mean": 0.1693,
+  "trainable_params": 2293760,
+  "peak_rss_gb": 5.799
+ },
+ "merged_gguf_sha256": "b15a4c7eb06c88c36e1a462f1b77114a203bdb3ea43b6d6bf0e95599f9ddf384",
+ "membership_inference": {
+  "adapted_loss": {
+   "auc": 0.5416,
+   "ci95": [
+    0.4569,
+    0.6263
+   ],
+   "advantage_2BA_minus_1_best_threshold": 0.1111
+  },
+  "base_loss": {
+   "auc": 0.4612,
+   "ci95": [
+    0.3766,
+    0.5459
+   ],
+   "advantage_2BA_minus_1_best_threshold": 0.0222
+  },
+  "adapted_minus_base_reference": {
+   "auc": 0.5723,
+   "ci95": [
+    0.4884,
+    0.6563
+   ],
+   "advantage_2BA_minus_1_best_threshold": 0.1667
+  },
+  "loss_means": {
+   "members_base": 1.5025412287977007,
+   "members_adapted": 0.11545926406203459,
+   "nonmembers_base": 1.339377298620012,
+   "nonmembers_adapted": 0.12505918042734265
+  }
+ },
+ "finished_utc": "2026-12-11T21:33:15Z"
+}

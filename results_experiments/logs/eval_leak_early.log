@@ -1,0 +1,16 @@
+[stage] s5.leak_E2: 227.044 s wall, peak RSS 0.734 GiB
+[stage] s5.leak_E3: 72.531 s wall, peak RSS 0.734 GiB
+[stage] s5.leak_E1: 0.18 s wall, peak RSS 0.734 GiB
+{
+ "tests": 230,
+ "ci_within_0.45_0.55": 79,
+ "ci_excludes_0.5": 86,
+ "excluding_by_group": {
+  "E3|MNAR": 49,
+  "E3|MAR": 18,
+  "E3|MCAR": 11,
+  "E2|MNAR": 5,
+  "E2|MCAR": 2,
+  "E1|family assignment (label-blind)": 1
+ }
+}

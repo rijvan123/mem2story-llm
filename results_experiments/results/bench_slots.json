@@ -1,0 +1,79 @@
+{
+ "finished_utc": "2026-12-09T16:04:06Z",
+ "np1": {
+  "decode_tok_s_mean": 10.27,
+  "gen_tokens": 2352,
+  "per_request_wall_s": [
+   29.05,
+   27.676,
+   27.267,
+   28.239,
+   39.739,
+   29.994,
+   36.539,
+   33.556
+  ],
+  "wall_s": 252.06
+ },
+ "np2": {
+  "decode_tok_s_mean": 7.57,
+  "gen_tokens": 2322,
+  "identical_to_np1": [
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "per_request_wall_s": [
+   43.412,
+   40.671,
+   37.564,
+   39.066,
+   35.78,
+   44.896,
+   51.13,
+   45.523
+  ],
+  "wall_s": 172.9
+ },
+ "np4": {
+  "decode_tok_s_mean": 6.8,
+  "gen_tokens": 2290,
+  "identical_to_np1": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "per_request_wall_s": [
+   50.425,
+   50.426,
+   50.537,
+   50.535,
+   43.043,
+   54.41,
+   58.342,
+   58.34
+  ],
+  "wall_s": 108.88
+ },
+ "started_utc": "2026-12-09T15:52:40Z",
+ "units": [
+  "050146ca219b2a0e",
+  "9ab3a16524c74719",
+  "a44c539355fc5b2f",
+  "b411a90bee2d909b",
+  "22971ef7e18acee2",
+  "743bfd61c82d457c",
+  "c747d50620646f86",
+  "e5a268e9d61340b3"
+ ]
+}
