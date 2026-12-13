@@ -1,0 +1,23 @@
+2026-12-12T15:01:56Z start sc_samples (resume)
+2026-12-12T19:12:22Z start sc_samples (resume)
+2026-12-12T19:30:43Z sc_samples exit 0; start repro
+2026-12-12T19:58:29Z repro exit 0
+2026-12-12T19:58:34Z start s6_validate.py items
+2026-12-12T19:58:37Z done s6_validate.py items
+2026-12-12T19:58:37Z start s6_validate.py nli selfcheck,own
+2026-12-12T20:25:35Z done s6_validate.py nli selfcheck,own
+2026-12-12T20:25:35Z start s6_validate.py items2
+2026-12-12T20:25:37Z done s6_validate.py items2
+2026-12-12T20:25:37Z start s6_validate.py nli all
+2026-12-12T20:42:11Z done s6_validate.py nli all
+2026-12-12T20:42:11Z start s6_validate.py decide
+2026-12-12T20:42:13Z done s6_validate.py decide
+2026-12-12T20:42:13Z start s6_stats.py
+2026-12-12T20:42:15Z done s6_stats.py
+2026-12-12T20:42:15Z start s6_plots.py
+2026-12-12T20:42:18Z done s6_plots.py
+2026-12-12T20:42:18Z start s6_tables.py
+2026-12-12T20:42:18Z done s6_tables.py
+2026-12-12T20:42:18Z start ../tools_s6/s6_rvl_full.py /tmp/s4work/out/s6/tables
+2026-12-12T20:42:18Z done ../tools_s6/s6_rvl_full.py /tmp/s4work/out/s6/tables
+2026-12-12T20:42:18Z post chain finished

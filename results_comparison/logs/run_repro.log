@@ -1,0 +1,19 @@
+2026-12-12T19:30:43Z repro pending 327 done 0
+2026-12-12T19:30:47Z server ready 2.5 s
+2026-12-12T19:33:07Z repro done 20 of 327
+2026-12-12T19:35:26Z repro done 40 of 327
+2026-12-12T19:38:04Z repro done 60 of 327
+2026-12-12T19:40:25Z repro done 80 of 327
+2026-12-12T19:42:54Z repro done 100 of 327
+2026-12-12T19:44:33Z repro done 120 of 327
+2026-12-12T19:45:52Z repro done 140 of 327
+2026-12-12T19:47:16Z repro done 160 of 327
+2026-12-12T19:48:41Z repro done 180 of 327
+2026-12-12T19:50:15Z repro done 200 of 327
+2026-12-12T19:51:30Z repro done 220 of 327
+2026-12-12T19:52:46Z repro done 240 of 327
+2026-12-12T19:54:04Z repro done 260 of 327
+2026-12-12T19:55:11Z repro done 280 of 327
+2026-12-12T19:56:43Z repro done 300 of 327
+2026-12-12T19:58:19Z repro done 320 of 327
+2026-12-12T19:58:29Z repro finished batch {'done': 327, 'errors': 0} wall_s 1662.3

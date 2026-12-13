@@ -1,0 +1,21 @@
+2026-12-12T14:27:43Z sc_samples pending 300 done 0
+2026-12-12T14:30:05Z server ready 139.2 s
+2026-12-12T14:33:57Z sc_samples done 20 of 300
+2026-12-12T14:36:52Z sc_samples done 40 of 300
+2026-12-12T14:40:55Z sc_samples done 60 of 300
+2026-12-12T14:43:46Z sc_samples done 80 of 300
+2026-12-12T14:47:04Z sc_samples done 100 of 300
+2026-12-12T14:49:30Z sc_samples done 120 of 300
+2026-12-12T14:53:49Z sc_samples done 140 of 300
+2026-12-12T14:57:09Z sc_samples done 160 of 300
+2026-12-12T15:01:57Z sc_samples pending 132 done 168
+2026-12-12T15:02:32Z server ready 34.3 s
+2026-12-12T15:06:49Z sc_samples done 20 of 132
+2026-12-12T19:12:25Z sc_samples pending 101 done 199
+2026-12-12T19:14:42Z server ready 134.5 s
+2026-12-12T19:18:35Z sc_samples done 20 of 101
+2026-12-12T19:21:39Z sc_samples done 40 of 101
+2026-12-12T19:24:13Z sc_samples done 60 of 101
+2026-12-12T19:27:46Z sc_samples done 80 of 101
+2026-12-12T19:30:36Z sc_samples done 100 of 101
+2026-12-12T19:30:43Z sc_samples finished batch {'done': 101, 'errors': 0} wall_s 960.9

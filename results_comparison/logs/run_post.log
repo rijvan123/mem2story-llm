@@ -1,0 +1,84 @@
+{
+ "repro_narratives": 327,
+ "claims": 439,
+ "own_items": 211,
+ "selfcheck_units": 60,
+ "selfcheck_pairs": 2750
+}
+2026-12-12T20:20:03Z selfcheck in_0000.jsonl 2500 pairs 1.97 pairs/s
+2026-12-12T20:22:40Z selfcheck in_0001.jsonl 250 pairs 1.69 pairs/s
+2026-12-12T20:25:35Z own in_0000.jsonl 216 pairs 1.92 pairs/s
+{"all_items": 400}
+2026-12-12T20:42:10Z all in_0000.jsonl 678 pairs 0.69 pairs/s
+{
+ "claims": 439,
+ "narratives": {
+  "M_alce": 90,
+  "M_conf": 90,
+  "M_volgpt": 27,
+  "SC_selfcheck": 90
+ },
+ "tau": {
+  "E1": "1.0",
+  "E2": "1.0",
+  "E3": "1.0"
+ }
+}
+{
+ "P": {
+  "units": 90,
+  "claims": 809,
+  "delivered": 108,
+  "FactP": 0.9537,
+  "Comp": 0.1211,
+  "coverage": 0.1335,
+  "UR_delivered": 0.0463
+ },
+ "P_E2": {
+  "units": 27,
+  "claims": 310,
+  "delivered": 37,
+  "FactP": 1.0,
+  "Comp": 0.1605,
+  "coverage": 0.1194,
+  "UR_delivered": 0.0
+ },
+ "SC_selfcheck": {
+  "units": 90,
+  "claims": 831,
+  "delivered": 655,
+  "FactP": 0.2595,
+  "Comp": 0.1056,
+  "coverage": 0.7882,
+  "UR_delivered": 0.7053
+ },
+ "M_alce": {
+  "units": 90,
+  "claims": 270,
+  "delivered": 270,
+  "FactP": 0.1519,
+  "Comp": 0.0758,
+  "coverage": 1.0,
+  "UR_delivered": 0.737
+ },
+ "M_conf": {
+  "units": 90,
+  "claims": 809,
+  "delivered": 0,
+  "FactP": null,
+  "Comp": 0.0,
+  "coverage": 0.0,
+  "UR_delivered": null
+ },
+ "M_volgpt": {
+  "units": 27,
+  "claims": 169,
+  "delivered": 169,
+  "FactP": 0.284,
+  "Comp": 0.0,
+  "coverage": 1.0,
+  "UR_delivered": 0.716
+ }
+}
+{"table4_rows": 10, "s2_rows": 27, "rvl_rows": 30}
+{"entries": 148, "changed": 30, "main_list": {"Journal article": 51, "Exception B": 6, "Conference paper": 5, "Exception A": 7}, "main_total": 69}
