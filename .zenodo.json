@@ -1,0 +1,7 @@
+{"title": "MemVeritas: Language-Model Narration of Malware Activity from Memory-Centred Multimodal Forensic Evidence with Conformal Claim Validation",
+ "upload_type": "software", "version": "v1.0.0", "access_right": "open", "license": "MIT",
+ "publication_date": "2026-12-13",
+ "creators": [{"name": "Beg, Rijvan", "affiliation": "Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India"}],
+ "description": "Code, configuration, prompt templates, mask specifications, diagram sources and data-provenance manifest accompanying the manuscript submitted to Scientific Reports. Contact: rijvan.beg@gmail.com",
+ "keywords": ["memory forensics", "large language models", "malware analysis", "grounded text generation", "evidence validation", "digital forensics"],
+ "related_identifiers": [{"identifier": "https://github.com/rijvan123/mem2story-llm", "relation": "isSupplementTo", "scheme": "url"}]}
